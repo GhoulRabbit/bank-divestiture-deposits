@@ -1,0 +1,24 @@
+market,quantity,low,high
+Jackson,unadjusted pre,2929.552806909,
+Jackson,unadjusted change,977.719160687,
+Jackson,fixed other first moment,475.466500000,
+Jackson,fixed other second moment,111472.683662250,
+Jackson,total at least x1,1024.168285083,
+Jackson,largest rival pct at most x1,29.799985456,
+Jackson,total at least x2,1022.534589340,
+Jackson,largest rival pct at most x2,29.847596666,
+Macon,pre after closure,3109.702395736,
+Macon,change after closure,460.159307843,
+Macon,pre stock after closure,1218.322000000,
+Macon,three firm floor x1,3410.733750000,
+Macon,mass upper x1,13.674161228,
+Macon,anonymous one effective balance x1,9.657528427,10.132041474
+Macon,stated effective balance x1,66.250000000,66.750000000
+Macon,stated balance share x1,24.966305390,24.983807836
+Macon,three firm floor x2,3409.660000000,
+Macon,mass upper x2,16.235692308,
+Macon,anonymous one effective balance x2,9.420697174,10.369724724
+Macon,stated effective balance x2,66.000000000,67.000000000
+Macon,stated balance share x2,24.957559273,24.992564170
+Colusa,fixed roster share,30.428619714,30.446315916
+Colusa,fixed roster pre,2348.782735931,

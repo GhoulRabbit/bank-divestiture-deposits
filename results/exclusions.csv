@@ -1,0 +1,19 @@
+market,case,quantity,lower,upper
+Akron,large balance x1,exclusion,153.534125695,213.388722588
+Akron,small balance x1,exclusion,3685.250001602,3688.033329594
+Akron,large balance x2,exclusion,123.371838135,243.084255829
+Akron,small balance x2,exclusion,3683.835608910,3689.402802023
+Canton,floor x1,amount,613.000000000,637.101687153
+Canton,floor x1,exclusion,0.000000000,163.457872726
+Canton,floor x2,amount,613.000000000,640.836879755
+Canton,floor x2,exclusion,0.000000000,182.415763288
+Canton,common aggregate,amount,613.150000000,613.450000000
+Canton,common aggregate,exclusion,118.576403508,162.634307051
+Jackson,large balance x1,exclusion,187.881729146,214.246231728
+Jackson,small balance x1,exclusion,253.772619320,269.936604582
+Jackson,joint x1,exclusion,199.529345167,201.569990168
+Jackson,joint x2,exclusion,198.502385831,202.583772820
+Belfast,residual booked outside,share,53.070627077,53.084715527
+Belfast,residual booked outside,HHI,3915.435122347,3917.280260699
+Belfast,residual retained,share,53.208593649,53.235055186
+Belfast,residual retained,HHI,3923.646082299,3926.230274140

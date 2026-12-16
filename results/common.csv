@@ -1,0 +1,37 @@
+variant,order,markets,possible_elsewhere,joint_certs
+display,2016-13,Ash,1,
+display,2018-07,Columbus|Greensburg,0,17393
+display,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,4977
+display,2019-17,Macon,1,
+display,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,
+display,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,
+half HHI,2016-13,Ash,1,
+half HHI,2018-07,Columbus|Greensburg,0,17393
+half HHI,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,
+half HHI,2019-17,Macon,1,
+half HHI,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,
+half HHI,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,
+fixed amount,2016-13,Ash,1,
+fixed amount,2018-07,Columbus|Greensburg,0,17393
+fixed amount,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,
+fixed amount,2019-17,Macon,1,
+fixed amount,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,
+fixed amount,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,
+double,2016-13,Ash,1,
+double,2018-07,Columbus|Greensburg,0,17393
+double,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,27619 4977 7888
+double,2019-17,Macon,1,
+double,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,4360
+double,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,
+narrow share,2016-13,Ash,1,
+narrow share,2018-07,Columbus|Greensburg,0,17393
+narrow share,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,4977
+narrow share,2019-17,Macon,1,
+narrow share,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,
+narrow share,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,
+wide share,2016-13,Ash,1,
+wide share,2018-07,Columbus|Greensburg,0,17393
+wide share,2019-16,Shore|Martinsville|Boston|Lumpkin|Wayne|Winston|Durham,0,4977
+wide share,2019-17,Macon,1,
+wide share,2021-07,Bay City|Cadillac|Gaylord|Gladwin|Roscommon,0,
+wide share,2022-20,Colusa|Glenn|Hood|Lincoln|Dalles|Tillamook,1,

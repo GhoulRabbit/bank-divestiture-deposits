@@ -1,0 +1,8 @@
+variant,share_error,change_error,amount_width_factor,cap,n,amount,office,office_fixed_total,order_only,office_only,neither
+display,0.05,1.0,1.0,0,22,21,14,14,Ash|Shore|Martinsville|Lumpkin|Wayne|Winston|Durham|Macon,Cadillac,
+half HHI,0.05,0.5,1.0,0,22,19,12,11,Ash|Martinsville|Boston|Lumpkin|Wayne|Durham|Macon|Gaylord,Cadillac,Shore|Winston
+fixed amount,0.05,1.0,0.0,0,22,20,14,14,Ash|Shore|Martinsville|Lumpkin|Wayne|Winston|Macon,Cadillac,Durham
+double,0.1,2.0,2.0,0,22,22,15,15,Ash|Shore|Lumpkin|Wayne|Winston|Durham|Macon,,
+narrow share,0.025,1.0,1.0,0,22,21,14,14,Ash|Shore|Martinsville|Lumpkin|Wayne|Winston|Durham|Macon,Cadillac,
+wide share,0.1,1.0,1.0,0,22,21,14,14,Ash|Shore|Martinsville|Lumpkin|Wayne|Winston|Durham|Macon,Cadillac,
+seller cap,0.05,1.0,1.0,1,22,18,14,14,Ash|Wayne|Winston|Durham|Macon,Cadillac,Shore|Martinsville|Lumpkin

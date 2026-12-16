@@ -1,0 +1,133 @@
+variant,market,stock_low,stock_high,zero,n_local,candidate_certs
+display,Ash,-1.783697,1.747262,1,0,
+display,Columbus,73.442880,84.952504,0,2,17393 6672
+display,Greensburg,-1.446280,0.768503,1,0,
+display,Shore,-0.105397,0.476561,1,0,
+display,Martinsville,-0.703166,0.265369,1,0,
+display,Boston,-0.200970,0.342139,1,0,
+display,Lumpkin,-0.225175,0.130620,1,0,
+display,Wayne,-0.123605,0.135145,1,0,
+display,Winston,361.565023,538.856914,0,2,4977 7888
+display,Durham,25.990953,143.756366,0,7,11507 12266 15019 28471 4977 57135 58596
+display,Macon,-0.608862,1.085808,1,0,
+display,Bay City,-45.893247,45.080845,1,4,11810 14926 4360 977
+display,Cadillac,-0.405578,-0.022723,0,0,
+display,Gaylord,-0.223681,0.517070,1,0,
+display,Gladwin,246.830159,259.413995,0,1,4360
+display,Roscommon,-0.337265,0.323749,1,0,
+display,Colusa,-0.607039,1.090856,1,0,
+display,Glenn,-0.283316,0.230026,1,0,
+display,Hood,-1.727575,1.296306,1,0,
+display,Lincoln,-0.755190,1.155593,1,0,
+display,Dalles,-1.145688,0.801731,1,0,
+display,Tillamook,-0.353412,0.293119,1,0,
+half HHI,Ash,-1.317329,1.278354,1,0,
+half HHI,Columbus,75.006386,83.380190,0,2,17393 6672
+half HHI,Greensburg,-1.172284,0.494678,1,0,
+half HHI,Shore,0.030027,0.338544,0,0,
+half HHI,Martinsville,-0.469839,0.034411,1,0,
+half HHI,Boston,-0.074178,0.214133,1,0,
+half HHI,Lumpkin,-0.161963,0.068129,1,0,
+half HHI,Wayne,-0.069039,0.080330,1,0,
+half HHI,Winston,403.247209,497.077567,0,1,7888
+half HHI,Durham,32.119092,138.529052,0,6,11507 12266 15019 28471 4977 58596
+half HHI,Macon,-0.280756,0.760692,1,0,
+half HHI,Bay City,-36.075359,35.206526,1,3,11810 4360 977
+half HHI,Cadillac,-0.325007,-0.102653,0,0,
+half HHI,Gaylord,-0.060914,0.353149,1,0,
+half HHI,Gladwin,249.562678,256.672519,0,1,4360
+half HHI,Roscommon,-0.266749,0.253831,1,0,
+half HHI,Colusa,-0.314147,0.799373,1,0,
+half HHI,Glenn,-0.174244,0.121204,1,0,
+half HHI,Hood,-1.276590,0.843017,1,0,
+half HHI,Lincoln,-0.476749,0.881759,1,0,
+half HHI,Dalles,-0.771447,0.425600,1,0,
+half HHI,Tillamook,-0.218179,0.158228,1,0,
+fixed amount,Ash,-1.674775,1.642535,1,0,
+fixed amount,Columbus,73.617935,84.784002,0,2,17393 6672
+fixed amount,Greensburg,-0.920878,0.247323,1,0,
+fixed amount,Shore,-0.094890,0.465325,1,0,
+fixed amount,Martinsville,-0.687217,0.249909,1,0,
+fixed amount,Boston,-0.185379,0.327598,1,0,
+fixed amount,Lumpkin,-0.190542,0.096635,1,0,
+fixed amount,Wayne,-0.105643,0.118151,1,0,
+fixed amount,Winston,363.615864,536.822122,0,2,4977 7888
+fixed amount,Durham,76.827854,103.632675,0,2,12266 28471
+fixed amount,Macon,-0.511731,0.989923,1,0,
+fixed amount,Bay City,-45.388829,44.632696,1,4,11810 14926 4360 977
+fixed amount,Cadillac,-0.396755,-0.031292,0,0,
+fixed amount,Gaylord,-0.191313,0.485402,1,0,
+fixed amount,Gladwin,247.399475,258.851660,0,1,4360
+fixed amount,Roscommon,-0.285016,0.272168,1,0,
+fixed amount,Colusa,-0.340478,0.828267,1,0,
+fixed amount,Glenn,-0.244240,0.191547,1,0,
+fixed amount,Hood,-1.591787,1.163786,1,0,
+fixed amount,Lincoln,-0.724994,1.126974,1,0,
+fixed amount,Dalles,-0.991189,0.649554,1,0,
+fixed amount,Tillamook,-0.299862,0.240385,1,0,
+double,Ash,-3.538216,3.523834,1,0,
+double,Columbus,67.728426,90.748067,0,2,17393 6672
+double,Greensburg,-2.557165,1.872436,1,0,
+double,Shore,-0.388594,0.775527,1,0,
+double,Martinsville,-1.194683,0.742492,1,0,
+double,Boston,-0.475823,0.617239,1,0,
+double,Lumpkin,-0.405712,0.305914,1,0,
+double,Wayne,-0.252522,0.264994,1,0,
+double,Winston,273.217479,627.802364,0,5,11063 27619 3510 4977 7888
+double,Durham,-50.314311,188.148177,1,10,11507 12266 15019 23220 28471 34934 4977 57135 58596 7888
+double,Macon,-1.466475,1.922988,1,0,
+double,Bay City,-91.061951,90.889417,1,8,11810 12899 14513 14926 34598 4360 57957 977
+double,Cadillac,-0.599193,0.166539,1,0,
+double,Gaylord,-0.590638,0.890909,1,0,
+double,Gladwin,240.564934,265.732788,0,1,4360
+double,Roscommon,-0.671159,0.650902,1,0,
+double,Colusa,-1.465834,1.937696,1,0,
+double,Glenn,-0.542579,0.487489,1,0,
+double,Hood,-3.230728,2.817134,1,0,
+double,Lincoln,-1.731964,2.090074,1,0,
+double,Dalles,-2.113929,1.780977,1,0,
+double,Tillamook,-0.680098,0.617345,1,0,
+narrow share,Ash,-1.424988,1.382581,1,0,
+narrow share,Columbus,74.657253,83.719629,0,2,17393 6672
+narrow share,Greensburg,-1.428592,0.749912,1,0,
+narrow share,Shore,-0.103197,0.472068,1,0,
+narrow share,Martinsville,-0.699939,0.264306,1,0,
+narrow share,Boston,-0.200970,0.340442,1,0,
+narrow share,Lumpkin,-0.215926,0.121980,1,0,
+narrow share,Wayne,-0.122665,0.133569,1,0,
+narrow share,Winston,363.081452,537.231615,0,2,4977 7888
+narrow share,Durham,27.082999,142.756721,0,7,11507 12266 15019 28471 4977 57135 58596
+narrow share,Macon,-0.558553,1.038496,1,0,
+narrow share,Bay City,-33.309940,32.345342,1,3,11810 4360 977
+narrow share,Cadillac,-0.394141,-0.033520,0,0,
+narrow share,Gaylord,-0.218598,0.510480,1,0,
+narrow share,Gladwin,246.949973,259.281694,0,1,4360
+narrow share,Roscommon,-0.267634,0.255217,1,0,
+narrow share,Colusa,-0.606079,1.089900,1,0,
+narrow share,Glenn,-0.282895,0.229606,1,0,
+narrow share,Hood,-1.493169,1.057191,1,0,
+narrow share,Lincoln,-0.564499,0.972523,1,0,
+narrow share,Dalles,-1.112190,0.765223,1,0,
+narrow share,Tillamook,-0.352866,0.292575,1,0,
+wide share,Ash,-2.497977,2.479843,1,0,
+wide share,Columbus,71.023325,87.427663,0,2,17393 6672
+wide share,Greensburg,-1.481591,0.805755,1,0,
+wide share,Shore,-0.109757,0.485630,1,0,
+wide share,Martinsville,-0.709655,0.267486,1,0,
+wide share,Boston,-0.200970,0.345558,1,0,
+wide share,Lumpkin,-0.243756,0.147825,1,0,
+wide share,Wayne,-0.125473,0.138318,1,0,
+wide share,Winston,358.536440,542.112106,0,2,4977 7888
+wide share,Durham,23.822391,145.770093,0,7,11507 12266 15019 28471 4977 57135 58596
+wide share,Macon,-0.709914,1.180027,1,0,
+wide share,Bay City,-70.961625,70.652115,1,7,11810 14513 14926 34598 4360 57957 977
+wide share,Cadillac,-0.428540,-0.001212,0,0,
+wide share,Gaylord,-0.233798,0.530316,1,0,
+wide share,Gladwin,246.591119,259.679250,0,1,4360
+wide share,Roscommon,-0.477035,0.460316,1,0,
+wide share,Colusa,-0.608968,1.092775,1,0,
+wide share,Glenn,-0.284163,0.230870,1,0,
+wide share,Hood,-2.194476,1.776503,1,0,
+wide share,Lincoln,-1.139828,1.518664,1,0,
+wide share,Dalles,-1.212405,0.875053,1,0,
+wide share,Tillamook,-0.354508,0.294212,1,0,

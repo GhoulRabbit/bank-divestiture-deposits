@@ -1,0 +1,98 @@
+order,state,start,stop,seller,buyer,UNINUMBR,DEPSUMBR,old_town,old_address,new_town,new_address
+2016-12,NY,2015,2017,16004,28178,182241,446624,Buffalo,14 Lafayette Square,Buffalo,14 Lafayette Square
+2016-12,NY,2015,2017,16004,28178,182275,65107,Lackawanna,1248 Abbott Road,Lackawanna,1248 Abbott Road
+2016-12,NY,2015,2017,16004,28178,182281,51210,Niagara Falls,4381 Military Road,Niagara Falls,4381 Military Road
+2016-12,NY,2015,2017,16004,28178,182285,107660,Niagara Falls,805 Main Street,Niagara Falls,805 Main Street
+2016-12,NY,2015,2017,16004,28178,182288,120038,North Tonawanda,1035 Payne Avenue,North Tonawanda,1035 Payne Avenue
+2016-12,NY,2015,2017,16004,28178,182293,221398,Kenmore,1690 Sheridan Drive,Kenmore,1690 Sheridan Drive
+2016-12,NY,2015,2017,16004,28178,182315,180447,Grand Island,2300 Grand Island Boulevard,Grand Island,2300 Grand Island Boulevard
+2016-12,NY,2015,2017,16004,28178,236517,132623,East Amherst,6409 Transit Road,East Amherst,6409 Transit Road
+2016-12,NY,2015,2017,16004,28178,236523,87027,Hamburg,5751 South Park Avenue,Hamburg,5751 South Park Avenue
+2016-12,NY,2015,2017,16004,28178,236530,44060,Orchard Park,3488 Amelia Drive,Orchard Park,3488 Amelia Drive
+2016-12,NY,2015,2017,16004,28178,357304,69593,Amherst,1531 Niagara Falls Blvd.,Amherst,1531 Niagara Falls Blvd.
+2016-12,NY,2015,2017,16004,28178,359003,46432,Buffalo,690 Kenmore Avenue,Buffalo,690 Kenmore Avenue
+2016-12,NY,2015,2017,16004,28178,455839,146175,Depew,2070 George Urban Boulevard,Depew,2070 George Urban Boulevard
+2016-12,NY,2015,2017,16004,28178,456255,15710,Buffalo,364 Connecticut Street,Buffalo,364 Connecticut Street
+2016-12,NY,2015,2017,16004,28178,461655,66581,Lewiston,500 Center Street,Lewiston,500 Center Street
+2016-12,NY,2015,2017,16004,28178,461663,155461,Lockport,55 East Avenue,Lockport,55 East Avenue
+2016-12,NY,2015,2017,16004,28178,461697,65278,Williamsville,4435 Transit Road,Williamsville,4435 Transit Road
+2016-12,NY,2015,2017,16004,28178,495052,87741,Amherst,3105 Niagara Falls Boulevard,Amherst,3105 Niagara Falls Boulevard
+2016-13,OH,2015,2017,13675,7468,4445,127300,Canton,100 Central Plaza South,Canton,100 Central Plaza South
+2016-13,OH,2015,2017,13675,7468,41107,53866,Ashtabula,4200 Park Avenue,Ashtabula,4200 Park Avenue
+2016-13,OH,2015,2017,13675,7468,41184,154048,Massillon,One First National Plaza,Massillon,140 Lincoln Way West
+2016-13,OH,2015,2017,13675,7468,211683,70258,Massillon,2704 Lincoln Way East,Massillon,2704 Lincoln Way East
+2016-13,OH,2015,2017,13675,7468,211685,79900,Massillon,"5594 Wales Avenue, N.W.",Massillon,"5594 Wales Avenue, N.W."
+2016-13,OH,2015,2017,13675,7468,211688,39380,North Canton,"6252 Middlebranch Ave, N.E.",Canton,"6252 Middlebranch Ave, N.E."
+2016-13,OH,2015,2017,13675,7468,228623,67931,Canal Fulton,2150 Locust Street,Canal Fulton,2150 Locust Street South
+2016-13,OH,2015,2017,13675,7468,266408,23961,Jefferson,22 West Jefferson Street,Jefferson,22 West Jefferson Street
+2016-13,OH,2015,2017,13675,7468,266910,264284,Canton,"2917 Whipple Avenue, N.W.",Canton,"2917 Whipple Avenue, N.W."
+2016-13,OH,2015,2017,13675,7468,266911,35438,Canton,"3100 Atlantic Boulevard, N.E.",Canton,"3100 Atlantic Boulevard, N.E."
+2016-13,OH,2015,2017,13675,7468,266913,92732,Canton,"1110 30th Street, N.W.",Canton,"1100 30th Street, N.W."
+2016-13,OH,2015,2017,13675,7468,266915,73428,Louisville,308 East Gorgas Street,Louisville,308 East Gorgas Street
+2016-13,OH,2015,2017,13675,7468,266917,169243,Canton,"4555 Belden Village St, N.W.",Canton,"4555 Belden Village St, N.W."
+2017-29,TN,2016,2018,59049,9176,186575,21453,Greeneville,255 West Summer Street,Greeneville,255 West Summer Street
+2017-29,TN,2016,2018,59049,9176,186577,12185,Greeneville,560 Van Hill Road,Greeneville,560 Van Hill Road
+2018-07,IN,2017,2019,5766,17393,217866,29823,Greensburg,304 East Tenth Street,Greensburg,304 East Tenth Street
+2018-07,IN,2017,2019,5766,17393,510151,86598,Columbus,"529 Washington Street, Suite 100",Columbus,"529 Washington Street, Suite 100"
+2018-07,IN,2017,2019,5766,17393,531155,0,Columbus,803 Washington Street,Columbus,803 Washington Street
+2018-07,IN,2017,2019,5766,17393,538100,15638,Columbus,1901 25th Street,Columbus,1901 25th Street
+2018-07,IN,2017,2019,5766,17393,540726,10692,Columbus,2310 Jonathon Moore Pike,Columbus,2310 Jonathan Moore Pike
+2018-09,AR,2017,2019,3857,28905,2532,64126,Mena,600 Highway 71 South,Mena,600 Highway 71 South
+2019-16,GA,2018,2021,867,4977,11305,36705,Jesup,175 South Macon Street,Jesup,175 South Macon Street
+2019-16,GA,2018,2021,867,4977,16827,56777,Dahlonega,111 South Chestatee Street,Dahlonega,111 S Chestatee St
+2019-16,NC,2018,2021,867,4977,293,81612,Pittsboro,88 Hillsboro Street,Pittsboro,88 Hillsboro St
+2019-16,NC,2018,2021,867,4977,40625,85849,Mocksville,880 Yadkinville Road,Mocksville,880 Yadkinville Rd
+2019-16,NC,2018,2021,867,4977,43218,108642,Hillsborough,260 South Churton Street,Hillsborough,260 South Churton Street
+2019-16,NC,2018,2021,867,4977,190656,113700,Chapel Hill,126 West Franklin Street,Chapel Hill,126 West Franklin Street
+2019-16,NC,2018,2021,867,4977,190666,79728,Durham,1516 North Gregson Street,Durham,1516 N Gregson St
+2019-16,NC,2018,2021,867,4977,190677,64796,Durham,2008 East Highway 54,Durham,2008 East Highway 54
+2019-16,NC,2018,2021,867,4977,190681,79236,Yadkinville,200 State Street,Yadkinville,200 S State St
+2019-16,NC,2018,2021,867,4977,190686,79932,Durham,5112 North Roxboro Road,Durham,5112 North Roxboro Road
+2019-16,NC,2018,2021,867,4977,190690,179844,Chapel Hill,201 South Estes Drive,Chapel Hill,201 South Estes Drive
+2019-16,NC,2018,2021,867,4977,190699,123929,Durham,1821 Hillandale Road,Durham,1821 Hillandale Road
+2019-16,NC,2018,2021,867,4977,190704,74923,Durham,4235 University Drive,Durham,4235 University Drive
+2019-16,NC,2018,2021,867,4977,190706,54092,Durham,1611 South Miami Boulevard,Durham,1611 S Miami Blvd
+2019-16,NC,2018,2021,867,4977,190712,80643,Roxboro,207 South Madison Boulevard,Roxboro,207 S Madison Blvd
+2019-16,NC,2018,2021,867,4977,190716,171067,Winston-Salem,2006 South Hawthorne Street,Winston-Salem,2006 South Hawthorne Street
+2019-16,NC,2018,2021,867,4977,190731,35045,Kernersville,1000 South Main Street,Kernersville,1000 South Main Street
+2019-16,NC,2018,2021,867,4977,190785,62392,Advance,5361 U.S. Highway 158,Advance,5361 U.S. Highway 158
+2019-16,NC,2018,2021,867,4977,234304,63374,Winston-Salem,2801 Reynolda Road,Winston Salem,2801 Reynolda Rd
+2019-16,NC,2018,2021,867,4977,234305,53796,Winston Salem,101 South Stratford Road,Winston Salem,101 South Stratford Road
+2019-16,NC,2018,2021,867,4977,234312,17899,Winston-Salem,4306 North Liberty Street,Winston-Salem,4306 North Liberty Street
+2019-16,NC,2018,2021,867,4977,234409,58330,Walkertown,2820 Old Hollow Road,Walkertown,2820 Old Hollow Road
+2019-16,VA,2018,2021,867,4977,6642,119040,Rocky Mount,260 South Main Street,Rocky Mount,260 S Main St
+2019-16,VA,2018,2021,867,4977,6884,68520,South Boston,410 Main Street,South Boston,410 Main Street
+2019-16,VA,2018,2021,867,4977,7151,84685,Onancock,62 Market Street,Onancock,62 Market Street
+2019-16,VA,2018,2021,867,4977,212508,68877,Collinsville,3000 Virginia Avenue,Collinsville,3000 Virginia Avenue
+2019-16,VA,2018,2021,867,4977,212509,128199,Martinsville,250 Commonwealth Blvd W,Martinsville,250 Commonwealth Blvd W
+2019-16,VA,2018,2021,867,4977,212512,56374,Stuart,114 West Blue Ridge Street,Stuart,114 West Blue Ridge Street
+2019-16,VA,2018,2021,867,4977,238022,40895,Cape Charles,21263 Lankford Hwy,Cape Charles,21263 Lankford Hwy
+2019-16,VA,2018,2021,867,4977,249897,57147,Hardy,13264 Booker T. Washington Highway,Hardy,13264 Booker T. Washington Highway
+2019-17,NC,2018,2021,31445,35465,284900,56677,Franklin,30 Hyatt Road,Franklin,30 Hyatt Road
+2019-17,NC,2018,2021,31445,35465,284901,55822,Highlands,473 Carolina Way,Highlands,473 Carolina Way
+2019-17,NC,2018,2021,31445,35465,357731,58112,Sylva,498 East Main Street,Sylva,498 E Main St
+2020-08,ME,2019,2021,20931,4256,251925,17761,Belfast,1 Belmont Avenue,Belfast,1b Belmont Ave
+2021-07,MI,2020,2022,28330,4360,7279,48328,Standish,220 South Main Street,Standish,220 South Main Street
+2021-07,MI,2020,2022,28330,4360,9208,126215,Big Rapids,125 North Michigan Avenue,Big Rapids,125 North Michigan Avenue
+2021-07,MI,2020,2022,28330,4360,15309,117845,Gaylord,521 West Main Street,Gaylord,521 West Main Street
+2021-07,MI,2020,2022,28330,4360,16054,40535,Grayling,2500 I-75 Business Loop,Grayling,2500 I-75 Business Loop
+2021-07,MI,2020,2022,28330,4360,33157,75581,Cadillac,302 S. Mitchell Street,Cadillac,302 S. Mitchell Street
+2021-07,MI,2020,2022,28330,4360,187404,101790,Midland,2910 Jefferson Avenue,Midland,2910 Jefferson Ave
+2021-07,MI,2020,2022,28330,4360,224513,40966,Au Gres,144 West Huron Drive,Au Gres,144 West Huron Drive
+2021-07,MI,2020,2022,28330,4360,226416,71708,Houghton Lake,7409 West Houghton Lake Drive,Houghton Lake,7409 West Houghton Lake Drive
+2021-07,MI,2020,2022,28330,4360,226417,62671,Mcbain,101 North Roland,Mcbain,101 N Roland St
+2021-07,MI,2020,2022,28330,4360,226418,86611,Cadillac,1408 North Mitchell Street,Cadillac,1408 North Mitchell Street
+2021-07,MI,2020,2022,28330,4360,232436,27830,Owosso,1345 East Main Street,Owosso,1345 East Main Street
+2021-07,MI,2020,2022,28330,4360,274237,50282,Fremont,211 West Main St,Fremont,211 West Main St
+2021-07,MI,2020,2022,28330,4360,466624,60418,Corunna,310 N Shiawassee Street,Corunna,310 N Shiawassee Street
+2021-07,MI,2020,2022,28330,4360,469356,33207,Charlevoix,1425 Bridge Street,Charlevoix,1425 Bridge Street
+2022-20,CA,2021,2024,24074,3440,197517,60883,Willows,155 North Tehama Street,Willows,155 N Tehama St
+2022-20,CA,2021,2024,24074,3440,197613,27254,Colusa,558 Market Street,Colusa,558 Market St
+2022-20,CA,2021,2024,24074,3440,198052,31551,Orland,328 Walker Street,Orland,328 Walker St
+2022-20,OR,2021,2024,33826,57633,44843,98289,Ontario,98 South Oregon Street,Ontario,98 South Oregon Street
+2022-20,OR,2021,2024,33826,57633,192519,52622,Waldport,425 Northwest Hemlock,Waldport,425 Northwest Hemlock
+2022-20,OR,2021,2024,33826,57633,192529,123454,Newport,506 Southwest Coast Highway,Newport,506 Southwest Coast Highway
+2022-20,OR,2021,2024,33826,57633,361150,51360,Manzanita,715 Laneda Avenue,Manzanita,715 Laneda Avenue
+2022-20,OR,2021,2024,33826,57633,492732,26468,Tillamook,1806 3rd Street,Tillamook,1806 3rd Street
+2022-20,WA,2021,2024,33826,57633,13641,60758,Goldendale,202 West Main Street,Goldendale,202 West Main Street
+2022-20,WA,2021,2024,33826,57633,249683,66188,White Salmon,390 Ne Tohomish St,White Salmon,390 NE Tohomish St

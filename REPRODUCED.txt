@@ -1,0 +1,25 @@
+Replication record, 17 December 2026
+What concentration figures reveal about bank divestitures, version 1.0
+
+Independent directory. All result CSVs, the generated exhibit file and PDF
+were removed from that copy before regeneration.
+CPython 3.12.14, site packages disabled for the calculation.
+582 independent quadratic checks. 65 level witnesses verified.
+All 17 result files and the LaTeX exhibits match byte for byte.
+All three office extracts match the frozen state responses.
+XeLaTeX, TeX Live 2024, three passes with shell escape disabled.
+All 22 pages match in extracted layout text and in a 72 dpi rendering.
+Times New Roman and TeX Gyre Termes Math embedded. Body text 12 bp.
+
+Source checks
+10 order files, 23 quarterly files and 28 FDIC queries verified by hash.
+124 numeric fields located within the recorded page ranges.
+64,582 office records checked against API response counts.
+2,920 initial records, 362 seller identifiers, 72 unmatched at the second date.
+93 of 94 positive links have a separate location check. The 96-address audit
+also includes two Virginia locations outside the scored markets and one
+zero-balance Indiana drive-through. The Mena announcement covers two offices.
+Checks performed by Astra. Transcriptions and the model are open to review.
+
+PDF SHA-256  57cdb8c31626a2e8257c33385b6c472baddc83a938916aa0771e4eb50c2b7adf
+LaTeX SHA-256  5281541a0ecc4d08e144a1ac51175ed0b00d65eae7abeeff03e6857b5c1f51a5
