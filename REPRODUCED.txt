@@ -1,3 +1,9 @@
+Current typesetting, 23 pages
+paper.pdf SHA-256  854a2cf592e2f78720f96908d3ca4672770951890ca0b4f90b5db634f4f7bd5b
+paper.tex SHA-256  244507631feeb179bd2037fa63aa61adbb09517d43d9c7484a6711815f960298
+
+Original replication record for commit a628fc0dfd5f0b51facfcd06ab8c0322fea53747
+
 Replication record, 17 December 2026
 What concentration figures reveal about bank divestitures, version 1.0
 

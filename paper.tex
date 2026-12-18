@@ -1,5 +1,5 @@
 \documentclass[12pt,a4paper]{article}
-\usepackage[hmargin=25mm,vmargin=24mm]{geometry}
+\usepackage[hmargin=27mm,top=23mm,bottom=25mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype,booktabs,needspace,tikz}
 \usepackage[hidelinks,unicode]{hyperref}
 \usepackage[font=small,labelsep=period]{caption}
@@ -8,13 +8,7 @@
 \newcommand{\ord}[1]{Order~#1}
 \setmainfont{Times New Roman}
 \setmathfont{texgyretermes-math.otf}
-\setlength{\parskip}{6bp}
-\setlength{\parindent}{1.15em}
 \setlength{\emergencystretch}{2em}
-\raggedbottom
-\widowpenalty=10000
-\clubpenalty=10000
-\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -28,15 +22,20 @@
 \newcommand{\NC}{\mathcal C}
 \hypersetup{pdftitle={What concentration figures reveal about bank divestitures},pdfauthor={Zirun Nie}}
 \input{exhibits.tex}
+\setlength{\parskip}{6bp}
+\setlength{\parindent}{1.15em}
+\raggedbottom
+\widowpenalty=6500
+\clubpenalty=6500
+\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
 \begin{document}
 \begin{center}
-{\fontsize{19bp}{23bp}\selectfont\bfseries What concentration figures reveal\\[2bp]about bank divestitures\par}
-\vspace{5pt}{\large Zirun Nie\par}
-Qiuzhen College, Tsinghua University\par
-17 December 2026 \quad Version 1.0
+{\fontsize{19bp}{23bp}\selectfont\bfseries What concentration figures reveal\\ about bank divestitures\par}
+\vspace{6pt}{\large Zirun Nie\par}
+{\small Qiuzhen College, Tsinghua University\par}
+\vspace{3pt}Version 1.0, 17 December 2026
 \end{center}
-
-\section*{Abstract}
+\noindent\textbf{Abstract.}
 A merger order reports a market share and a change in concentration. Can those two numbers identify the bank buying the divested deposits? I derive a sharp interval for the buyer's prior deposits and a finite test that remains exact under simultaneous errors in all four balances. Each of two North Carolina markets admits several local buyers. Their intersection singles out the bank that subsequently acquired the offices, even though the closest individual fit in each market selects a different bank. Across 22 markets, the quoted divestiture amount fits the share and change in 21 cases, against 14 for the original deposits at the transferred offices. Adding the final concentration level reduces those counts to 19 and 12. I use two rounds of published concentration figures to bound the amount transferred in Buffalo without fixing the balances of every rival. The bounds depend materially on reporting precision.
 
 \section{Which bank took the deposits?}
