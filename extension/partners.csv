@@ -1,0 +1,366 @@
+order,test,lead,market,upper_tick,full_thrift,partners
+2016-13,reduced,13716,Ash,420553149,,new
+2016-13,reduced,2281,Ash,130716029,,new
+2016-13,reduced,28178,Ash,208249641,,new
+2016-13,reduced,28677,Ash,463389196,,new
+2016-13,reduced,outside,Ash,0,,none needed
+2018-07,reduced,14113,Columbus,193479185,,13109
+2018-07,reduced,14113,Greensburg,193479185,,none needed
+2018-07,reduced,14561,Columbus,33200794,,13109
+2018-07,reduced,14561,Greensburg,33200794,,none needed
+2018-07,reduced,15714,Columbus,235580280,,13109
+2018-07,reduced,15714,Greensburg,235580280,,none needed
+2018-07,reduced,17393,Columbus,0,,none needed
+2018-07,reduced,17393,Greensburg,0,,none needed
+2018-07,reduced,23220,Columbus,241038926,,13109
+2018-07,reduced,23220,Greensburg,241038926,,none needed
+2018-07,reduced,32296,Columbus,172265494,32296,13109
+2018-07,reduced,32296,Greensburg,172265494,,none needed
+2018-07,reduced,4365,Columbus,202137804,,13109
+2018-07,reduced,4365,Greensburg,202137804,,none needed
+2018-07,reduced,5779,Columbus,408468437,,new
+2018-07,reduced,5779,Greensburg,408468437,,none needed
+2018-07,reduced,9092,Columbus,33731076,,new
+2018-07,reduced,9092,Greensburg,33731076,,none needed
+2018-07,reduced,outside,Columbus,251940769,,13109
+2018-07,reduced,outside,Greensburg,251940769,,none needed
+2019-16,reduced,11063,Shore,300654425,,none needed
+2019-16,reduced,11063,Martinsville,300654425,,none needed
+2019-16,reduced,11063,Boston,300654425,,none needed
+2019-16,reduced,11063,Lumpkin,300654425,,none needed
+2019-16,reduced,11063,Wayne,300654425,,none needed
+2019-16,reduced,11063,Winston,300654425,,110|11507|12266|15019|23220|27619|3510|35583|4977|58596|58659|6384|6837|7888|new
+2019-16,reduced,11063,Durham,300654425,,new
+2019-16,reduced,11507,Shore,221498057,,none needed
+2019-16,reduced,11507,Martinsville,221498057,,new
+2019-16,reduced,11507,Boston,221498057,,none needed
+2019-16,reduced,11507,Lumpkin,221498057,,none needed
+2019-16,reduced,11507,Wayne,221498057,,none needed
+2019-16,reduced,11507,Winston,221498057,,3511
+2019-16,reduced,11507,Durham,221498057,,none needed
+2019-16,reduced,12266,Shore,176013356,,none needed
+2019-16,reduced,12266,Martinsville,176013356,,none needed
+2019-16,reduced,12266,Boston,176013356,,none needed
+2019-16,reduced,12266,Lumpkin,176013356,,none needed
+2019-16,reduced,12266,Wayne,176013356,,none needed
+2019-16,reduced,12266,Winston,176013356,,3511
+2019-16,reduced,12266,Durham,176013356,,none needed
+2019-16,reduced,15019,Shore,162119372,,none needed
+2019-16,reduced,15019,Martinsville,162119372,,none needed
+2019-16,reduced,15019,Boston,162119372,,none needed
+2019-16,reduced,15019,Lumpkin,162119372,,none needed
+2019-16,reduced,15019,Wayne,162119372,,none needed
+2019-16,reduced,15019,Winston,162119372,,3511
+2019-16,reduced,15019,Durham,162119372,,none needed
+2019-16,reduced,23220,Shore,180712615,,none needed
+2019-16,reduced,23220,Martinsville,180712615,,11507|27677|29685|34209|3511|35274|6837|new
+2019-16,reduced,23220,Boston,180712615,,none needed
+2019-16,reduced,23220,Lumpkin,180712615,,none needed
+2019-16,reduced,23220,Wayne,180712615,,none needed
+2019-16,reduced,23220,Winston,180712615,,3511
+2019-16,reduced,23220,Durham,180712615,,24045|3510|3511
+2019-16,reduced,27619,Shore,35660103,,none needed
+2019-16,reduced,27619,Martinsville,35660103,,none needed
+2019-16,reduced,27619,Boston,35660103,,none needed
+2019-16,reduced,27619,Lumpkin,35660103,,none needed
+2019-16,reduced,27619,Wayne,35660103,,none needed
+2019-16,reduced,27619,Winston,35660103,,3511
+2019-16,reduced,27619,Durham,35660103,,24045|3511
+2019-16,reduced,27677,Shore,186043575,,none needed
+2019-16,reduced,27677,Martinsville,186043575,,11507|23220|29685|34209|3511|new
+2019-16,reduced,27677,Boston,186043575,,none needed
+2019-16,reduced,27677,Lumpkin,186043575,,none needed
+2019-16,reduced,27677,Wayne,186043575,,none needed
+2019-16,reduced,27677,Winston,186043575,,3511
+2019-16,reduced,27677,Durham,186043575,,24045|3510|3511
+2019-16,reduced,28471,Shore,186043575,,none needed
+2019-16,reduced,28471,Martinsville,186043575,,none needed
+2019-16,reduced,28471,Boston,186043575,,none needed
+2019-16,reduced,28471,Lumpkin,186043575,,none needed
+2019-16,reduced,28471,Wayne,186043575,,none needed
+2019-16,reduced,28471,Winston,186043575,,3511
+2019-16,reduced,28471,Durham,186043575,,none needed
+2019-16,reduced,29685,Shore,186043575,,none needed
+2019-16,reduced,29685,Martinsville,186043575,,11507|23220|27677|34209|3511|35274|6837|new
+2019-16,reduced,29685,Boston,186043575,,none needed
+2019-16,reduced,29685,Lumpkin,186043575,,none needed
+2019-16,reduced,29685,Wayne,186043575,,none needed
+2019-16,reduced,29685,Winston,186043575,,3511
+2019-16,reduced,29685,Durham,186043575,,24045|3510|3511
+2019-16,reduced,34209,Shore,186043575,,none needed
+2019-16,reduced,34209,Martinsville,186043575,,11507|23220|27677|29685|3511|35274|6837|new
+2019-16,reduced,34209,Boston,186043575,,none needed
+2019-16,reduced,34209,Lumpkin,186043575,,none needed
+2019-16,reduced,34209,Wayne,186043575,,none needed
+2019-16,reduced,34209,Winston,186043575,,3511
+2019-16,reduced,34209,Durham,186043575,,24045|3510|3511
+2019-16,reduced,34934,Shore,186043575,,none needed
+2019-16,reduced,34934,Martinsville,186043575,,none needed
+2019-16,reduced,34934,Boston,186043575,,none needed
+2019-16,reduced,34934,Lumpkin,186043575,,none needed
+2019-16,reduced,34934,Wayne,186043575,,none needed
+2019-16,reduced,34934,Winston,186043575,,3511
+2019-16,reduced,34934,Durham,186043575,,24045|3510|3511
+2019-16,reduced,35274,Shore,249733333,,none needed
+2019-16,reduced,35274,Martinsville,249733333,,new
+2019-16,reduced,35274,Boston,249733333,,none needed
+2019-16,reduced,35274,Lumpkin,249733333,,none needed
+2019-16,reduced,35274,Wayne,249733333,,none needed
+2019-16,reduced,35274,Winston,249733333,,3511
+2019-16,reduced,35274,Durham,249733333,,24045|3510|3511
+2019-16,reduced,35583,Shore,95396189,,none needed
+2019-16,reduced,35583,Martinsville,95396189,,none needed
+2019-16,reduced,35583,Boston,95396189,,none needed
+2019-16,reduced,35583,Lumpkin,95396189,,none needed
+2019-16,reduced,35583,Wayne,95396189,,none needed
+2019-16,reduced,35583,Winston,95396189,,3511
+2019-16,reduced,35583,Durham,95396189,,new
+2019-16,reduced,4832,Shore,186043575,,5874|new
+2019-16,reduced,4832,Martinsville,186043575,,none needed
+2019-16,reduced,4832,Boston,186043575,,none needed
+2019-16,reduced,4832,Lumpkin,186043575,,none needed
+2019-16,reduced,4832,Wayne,186043575,,none needed
+2019-16,reduced,4832,Winston,186043575,,3511
+2019-16,reduced,4832,Durham,186043575,,24045|3510|3511
+2019-16,reduced,4977,Shore,0,,none needed
+2019-16,reduced,4977,Martinsville,0,,none needed
+2019-16,reduced,4977,Boston,0,,none needed
+2019-16,reduced,4977,Lumpkin,0,,none needed
+2019-16,reduced,4977,Wayne,0,,none needed
+2019-16,reduced,4977,Winston,0,,none needed
+2019-16,reduced,4977,Durham,0,,none needed
+2019-16,reduced,57135,Shore,186043575,,none needed
+2019-16,reduced,57135,Martinsville,186043575,,none needed
+2019-16,reduced,57135,Boston,186043575,,none needed
+2019-16,reduced,57135,Lumpkin,186043575,,none needed
+2019-16,reduced,57135,Wayne,186043575,,none needed
+2019-16,reduced,57135,Winston,186043575,,3511
+2019-16,reduced,57135,Durham,186043575,,none needed
+2019-16,reduced,58143,Shore,186043575,,none needed
+2019-16,reduced,58143,Martinsville,186043575,,none needed
+2019-16,reduced,58143,Boston,186043575,,none needed
+2019-16,reduced,58143,Lumpkin,186043575,,new
+2019-16,reduced,58143,Wayne,186043575,,none needed
+2019-16,reduced,58143,Winston,186043575,,3511
+2019-16,reduced,58143,Durham,186043575,,24045|3510|3511
+2019-16,reduced,58659,Shore,179256328,,none needed
+2019-16,reduced,58659,Martinsville,179256328,,none needed
+2019-16,reduced,58659,Boston,179256328,,none needed
+2019-16,reduced,58659,Lumpkin,179256328,,none needed
+2019-16,reduced,58659,Wayne,179256328,,none needed
+2019-16,reduced,58659,Winston,179256328,,3511
+2019-16,reduced,58659,Durham,179256328,,24045|3510|3511
+2019-16,reduced,5874,Shore,186043575,,4832|new
+2019-16,reduced,5874,Martinsville,186043575,,none needed
+2019-16,reduced,5874,Boston,186043575,,none needed
+2019-16,reduced,5874,Lumpkin,186043575,,none needed
+2019-16,reduced,5874,Wayne,186043575,,none needed
+2019-16,reduced,5874,Winston,186043575,,3511
+2019-16,reduced,5874,Durham,186043575,,24045|3510|3511
+2019-16,reduced,7888,Shore,17341473,,none needed
+2019-16,reduced,7888,Martinsville,17341473,,none needed
+2019-16,reduced,7888,Boston,17341473,,none needed
+2019-16,reduced,7888,Lumpkin,17341473,,none needed
+2019-16,reduced,7888,Wayne,17341473,,none needed
+2019-16,reduced,7888,Winston,17341473,,none needed
+2019-16,reduced,7888,Durham,17341473,,new
+2019-16,reduced,outside,Shore,186043575,,none needed
+2019-16,reduced,outside,Martinsville,186043575,,none needed
+2019-16,reduced,outside,Boston,186043575,,none needed
+2019-16,reduced,outside,Lumpkin,186043575,,none needed
+2019-16,reduced,outside,Wayne,186043575,,none needed
+2019-16,reduced,outside,Winston,186043575,,3511
+2019-16,reduced,outside,Durham,186043575,,24045|3510|3511
+2019-17,reduced,12368,Macon,223028188,,new
+2019-17,reduced,16889,Macon,489228344,,new
+2019-17,reduced,3510,Macon,281976517,,new
+2019-17,reduced,57784,Macon,473575720,,new
+2019-17,reduced,outside,Macon,0,,none needed
+2021-07,reduced,4360,Bay City,101431,,none needed
+2021-07,reduced,4360,Cadillac,101431,,new
+2021-07,reduced,4360,Gaylord,101431,,none needed
+2021-07,reduced,4360,Gladwin,101431,,none needed
+2021-07,reduced,4360,Roscommon,101431,,none needed
+2022-20,reduced,outside,Colusa,0,,none needed
+2022-20,reduced,outside,Glenn,0,,none needed
+2022-20,reduced,outside,Hood,0,,none needed
+2022-20,reduced,outside,Lincoln,0,,none needed
+2022-20,reduced,outside,Dalles,0,,none needed
+2022-20,reduced,outside,Tillamook,0,,none needed
+2016-13,level,13716,Ash,420553149,28178,new
+2016-13,level,2281,Ash,130716029,28178,new
+2016-13,level,28178,Ash,240660124,28677,new
+2016-13,level,28677,Ash,463389196,28178,new
+2016-13,level,outside,Ash,0,28178,none needed
+2018-07,level,14113,Columbus,193479185,,13109
+2018-07,level,14113,Greensburg,193479185,,none needed
+2018-07,level,14561,Columbus,33200794,,13109
+2018-07,level,14561,Greensburg,33200794,,none needed
+2018-07,level,15714,Columbus,235580280,,13109
+2018-07,level,15714,Greensburg,235580280,,none needed
+2018-07,level,17393,Columbus,0,,none needed
+2018-07,level,17393,Greensburg,0,,none needed
+2018-07,level,23220,Columbus,241038926,,13109
+2018-07,level,23220,Greensburg,241038926,,none needed
+2018-07,level,32296,Columbus,214719883,,13109
+2018-07,level,32296,Greensburg,214719883,,none needed
+2018-07,level,4365,Columbus,202137804,,13109
+2018-07,level,4365,Greensburg,202137804,,none needed
+2018-07,level,5779,Columbus,408468437,,new
+2018-07,level,5779,Greensburg,408468437,,none needed
+2018-07,level,9092,Columbus,33731076,,new
+2018-07,level,9092,Greensburg,33731076,,none needed
+2018-07,level,outside,Columbus,251940769,,13109
+2018-07,level,outside,Greensburg,251940769,,none needed
+2019-16,level,11063,Shore,315623370,,none needed
+2019-16,level,11063,Martinsville,315623370,,none needed
+2019-16,level,11063,Boston,315623370,,none needed
+2019-16,level,11063,Lumpkin,315623370,,none needed
+2019-16,level,11063,Wayne,315623370,,none needed
+2019-16,level,11063,Winston,315623370,,110|11507|12266|15019|23220|27619|3510|35583|4977|58596|58659|6384|6837|7888|new
+2019-16,level,11063,Durham,315623370,28471,new
+2019-16,level,11507,Shore,221498057,,none needed
+2019-16,level,11507,Martinsville,221498057,,new
+2019-16,level,11507,Boston,221498057,,none needed
+2019-16,level,11507,Lumpkin,221498057,,none needed
+2019-16,level,11507,Wayne,221498057,,none needed
+2019-16,level,11507,Winston,221498057,,3511
+2019-16,level,11507,Durham,221498057,28471,24045|3510|3511
+2019-16,level,12266,Shore,178340332,,none needed
+2019-16,level,12266,Martinsville,178340332,,none needed
+2019-16,level,12266,Boston,178340332,,none needed
+2019-16,level,12266,Lumpkin,178340332,,none needed
+2019-16,level,12266,Wayne,178340332,,none needed
+2019-16,level,12266,Winston,178340332,,3511
+2019-16,level,12266,Durham,178340332,28471,none needed
+2019-16,level,15019,Shore,164504676,,none needed
+2019-16,level,15019,Martinsville,164504676,,none needed
+2019-16,level,15019,Boston,164504676,,none needed
+2019-16,level,15019,Lumpkin,164504676,,none needed
+2019-16,level,15019,Wayne,164504676,,none needed
+2019-16,level,15019,Winston,164504676,,3511
+2019-16,level,15019,Durham,164504676,28471,24045|3510|3511
+2019-16,level,23220,Shore,183020144,,none needed
+2019-16,level,23220,Martinsville,183020144,,11507|27677|29685|34209|3511|35274|6837|new
+2019-16,level,23220,Boston,183020144,,none needed
+2019-16,level,23220,Lumpkin,183020144,,none needed
+2019-16,level,23220,Wayne,183020144,,none needed
+2019-16,level,23220,Winston,183020144,,3511
+2019-16,level,23220,Durham,183020144,28471,24045|3511
+2019-16,level,27619,Shore,38642861,,none needed
+2019-16,level,27619,Martinsville,38642861,,none needed
+2019-16,level,27619,Boston,38642861,,none needed
+2019-16,level,27619,Lumpkin,38642861,,none needed
+2019-16,level,27619,Wayne,38642861,,none needed
+2019-16,level,27619,Winston,38642861,,3511
+2019-16,level,27619,Durham,38642861,28471,24045
+2019-16,level,27677,Shore,188329210,,none needed
+2019-16,level,27677,Martinsville,188329210,,11507|23220|29685|34209|3511|35274|new
+2019-16,level,27677,Boston,188329210,,none needed
+2019-16,level,27677,Lumpkin,188329210,,none needed
+2019-16,level,27677,Wayne,188329210,,none needed
+2019-16,level,27677,Winston,188329210,,3511
+2019-16,level,27677,Durham,188329210,28471,24045|3511
+2019-16,level,28471,Shore,188329210,,none needed
+2019-16,level,28471,Martinsville,188329210,,none needed
+2019-16,level,28471,Boston,188329210,,none needed
+2019-16,level,28471,Lumpkin,188329210,,none needed
+2019-16,level,28471,Wayne,188329210,,none needed
+2019-16,level,28471,Winston,188329210,,3511
+2019-16,level,28471,Durham,188329210,28471,11063|11507|12266|15019|23220|34934|35583|4977|57135|58596|6384|7888|new
+2019-16,level,29685,Shore,188329210,,none needed
+2019-16,level,29685,Martinsville,188329210,,11507|23220|27677|34209|3511|35274|6837|new
+2019-16,level,29685,Boston,188329210,,none needed
+2019-16,level,29685,Lumpkin,188329210,,none needed
+2019-16,level,29685,Wayne,188329210,,none needed
+2019-16,level,29685,Winston,188329210,,3511
+2019-16,level,29685,Durham,188329210,28471,24045|3511
+2019-16,level,34209,Shore,188329210,,none needed
+2019-16,level,34209,Martinsville,188329210,,11507|23220|27677|29685|3511|35274|6837|new
+2019-16,level,34209,Boston,188329210,,none needed
+2019-16,level,34209,Lumpkin,188329210,,none needed
+2019-16,level,34209,Wayne,188329210,,none needed
+2019-16,level,34209,Winston,188329210,,3511
+2019-16,level,34209,Durham,188329210,28471,24045|3511
+2019-16,level,34934,Shore,188329210,,none needed
+2019-16,level,34934,Martinsville,188329210,,none needed
+2019-16,level,34934,Boston,188329210,,none needed
+2019-16,level,34934,Lumpkin,188329210,,none needed
+2019-16,level,34934,Wayne,188329210,,none needed
+2019-16,level,34934,Winston,188329210,,3511
+2019-16,level,34934,Durham,188329210,28471,24045|3510|3511
+2019-16,level,35274,Shore,249733333,,none needed
+2019-16,level,35274,Martinsville,249733333,,new
+2019-16,level,35274,Boston,249733333,,none needed
+2019-16,level,35274,Lumpkin,249733333,,none needed
+2019-16,level,35274,Wayne,249733333,,none needed
+2019-16,level,35274,Winston,249733333,,3511
+2019-16,level,35274,Durham,249733333,28471,24045|3510|3511
+2019-16,level,35583,Shore,106348547,,none needed
+2019-16,level,35583,Martinsville,106348547,,none needed
+2019-16,level,35583,Boston,106348547,,none needed
+2019-16,level,35583,Lumpkin,106348547,,none needed
+2019-16,level,35583,Wayne,106348547,,none needed
+2019-16,level,35583,Winston,106348547,,3511
+2019-16,level,35583,Durham,106348547,28471,new
+2019-16,level,4832,Shore,188329210,,5874|new
+2019-16,level,4832,Martinsville,188329210,,none needed
+2019-16,level,4832,Boston,188329210,,none needed
+2019-16,level,4832,Lumpkin,188329210,,none needed
+2019-16,level,4832,Wayne,188329210,,none needed
+2019-16,level,4832,Winston,188329210,,3511
+2019-16,level,4832,Durham,188329210,28471,24045|3511
+2019-16,level,4977,Shore,0,,none needed
+2019-16,level,4977,Martinsville,0,,none needed
+2019-16,level,4977,Boston,0,,none needed
+2019-16,level,4977,Lumpkin,0,,none needed
+2019-16,level,4977,Wayne,0,,none needed
+2019-16,level,4977,Winston,0,,none needed
+2019-16,level,4977,Durham,0,28471,none needed
+2019-16,level,57135,Shore,188329210,,none needed
+2019-16,level,57135,Martinsville,188329210,,none needed
+2019-16,level,57135,Boston,188329210,,none needed
+2019-16,level,57135,Lumpkin,188329210,,none needed
+2019-16,level,57135,Wayne,188329210,,none needed
+2019-16,level,57135,Winston,188329210,,3511
+2019-16,level,57135,Durham,188329210,28471,24045|3510|3511
+2019-16,level,58143,Shore,188329210,,none needed
+2019-16,level,58143,Martinsville,188329210,,none needed
+2019-16,level,58143,Boston,188329210,,none needed
+2019-16,level,58143,Lumpkin,188329210,,new
+2019-16,level,58143,Wayne,188329210,,none needed
+2019-16,level,58143,Winston,188329210,,3511
+2019-16,level,58143,Durham,188329210,28471,24045|3511
+2019-16,level,58659,Shore,181569869,,none needed
+2019-16,level,58659,Martinsville,181569869,,none needed
+2019-16,level,58659,Boston,181569869,,none needed
+2019-16,level,58659,Lumpkin,181569869,,none needed
+2019-16,level,58659,Wayne,181569869,,none needed
+2019-16,level,58659,Winston,181569869,,3511
+2019-16,level,58659,Durham,181569869,28471,24045|3511
+2019-16,level,5874,Shore,188329210,,4832|new
+2019-16,level,5874,Martinsville,188329210,,none needed
+2019-16,level,5874,Boston,188329210,,none needed
+2019-16,level,5874,Lumpkin,188329210,,none needed
+2019-16,level,5874,Wayne,188329210,,none needed
+2019-16,level,5874,Winston,188329210,,3511
+2019-16,level,5874,Durham,188329210,28471,24045|3511
+2019-16,level,7888,Shore,26772101,,none needed
+2019-16,level,7888,Martinsville,26772101,,none needed
+2019-16,level,7888,Boston,26772101,,none needed
+2019-16,level,7888,Lumpkin,26772101,,none needed
+2019-16,level,7888,Wayne,26772101,,none needed
+2019-16,level,7888,Winston,26772101,,none needed
+2019-16,level,7888,Durham,26772101,28471,new
+2019-16,level,outside,Shore,188329210,,none needed
+2019-16,level,outside,Martinsville,188329210,,none needed
+2019-16,level,outside,Boston,188329210,,none needed
+2019-16,level,outside,Lumpkin,188329210,,none needed
+2019-16,level,outside,Wayne,188329210,,none needed
+2019-16,level,outside,Winston,188329210,,3511
+2019-16,level,outside,Durham,188329210,28471,24045|3511
+2021-07,level,4360,Bay City,101431,,none needed
+2021-07,level,4360,Cadillac,101431,,new
+2021-07,level,4360,Gaylord,101431,,none needed
+2021-07,level,4360,Gladwin,101431,,none needed
+2021-07,level,4360,Roscommon,101431,,none needed

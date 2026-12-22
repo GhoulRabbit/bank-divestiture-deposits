@@ -1,54 +1,56 @@
 # What concentration figures reveal about bank divestitures
 
-Zirun Nie, Qiuzhen College, Tsinghua University. Research preprint, version 1.0, December 17, 2026.
+Zirun Nie · Qiuzhen College, Tsinghua University · Research preprint · Version 2.0, December 22, 2026
 
-[Paper](paper.pdf) · [Research page](https://ghoulrabbit.github.io/bank-divestiture-deposits/) · [Source](paper.tex) · [Replication record](REPRODUCED.txt) · [Citable version](https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/v1.0)
+[Paper](paper.pdf) · [Source](paper.tex) · [Research page](https://ghoulrabbit.github.io/bank-divestiture-deposits/) · [Data](DATA.md) · [Replication](REPLICATION.md) · [Run record](REPRODUCED.txt)
 
-## Can a bank merger remedy reveal the buyer from an HHI change?
+## Can a change in the Herfindahl–Hirschman index identify the buyer of divested branches?
 
-When offices change hands, three balances matter. A branch deposit record gives the balance originally booked there. A sale can carry a different set of customers. The recipient may already have deposits nearby.
+The seven BB&T markets in the panel give a precise answer if the same bank takes the full package. Intersecting the admissible lists recovers First Tennessee, certificate 4977. Ranking by the closest local fit misses the buyer twice in North Carolina.
 
-Given one buyer, the two merging balances a and b, buyer stock c and a transfer d, the change h in the Herfindahl–Hirschman index and merged percentage share p satisfy
+Keep all initial positions, market sizes and transfers fixed. First National Bank of Pennsylvania can take at least 95.096% of every sale, with two small offices going to other institutions and nothing going to 4977. Every HHI agrees exactly. The sharp uniform cap on what must go elsewhere is 4.903664% to six decimals. This is a counterfactual about the numerical disclosures. The agreement and subsequent office records establish who actually bought the branches.
 
-    h / (2p²) = ((a − d)(b − d) + cd) / (a + b − d)².
+- [Two allocations at the same seven sets of inputs](extension/witnesses.csv) and [whole-office bounds](extension/assignments.csv)
+- [Exact equivalence](extension/twins.csv), [rounded figures](extension/lead.csv) and [fixed office weights](extension/offices.csv)
+- [Cubic separation bounds](extension/cubic_bounds.csv) and [roster diagnostics](extension/raw_roster.csv)
 
-This eliminates the market denominator. The paper gives the exact buyer interval under reporting tolerances and a 40-evaluation bound when all four balances can vary independently inside intervals. Adding a final index gives further restrictions on the balances of missing competitors.
+For the rounded figures, the first alternative lead fits at 1.73415% using the share and change, or 2.67721% after adding the final level and roster. These tests allow each explanation to choose its own values within the reporting bands. The exact comparison fixes those values across the two explanations. The paper documents separate discrepancies in the number of Durham institutions and the pre-remedy Winston–Salem HHI.
 
-In each of two North Carolina markets, picking the closest individual fit misses the eventual buyer. Intersecting both candidate sets gives certificate 4977, the observed recipient. This result is sensitive to measurement error. In seven markets jointly the second certificate becomes possible at 1.4821 times the reporting widths.
+## Which extra information resolves a split?
 
-The release covers 33 market calculations from ten US orders. In 22 comparable markets the assigned amounts and pre-sale site balances fit the reported share and change 21 and 14 times respectively. Excluding the seven BB&T markets leaves 14 and 13. Adding the final level and reconstructed roster to the full panel gives 19 and 12. The sample is selected, and the tests address consistency with a stated accounting model.
+With the same underlying inputs and at least 95% going to a common lead, a quarter-point tolerance between the HHIs forces a competing lead to raise the Winston–Salem sum of cubed percentage shares by more than 2.11. In general, equality of the first m+1 power sums against a single buyer forces up to m positive transfers to tile one interval of balances. For two plans with at most p and q recipients, equality through order p+q forces the same final multiset. This order is sharp even when each plan has a dominant buyer. Matching a multiset can still leave labels unresolved.
 
-**What did the Buffalo bank divestiture transfer?** Eighteen offices held $2,109 million at the initial snapshot. Using both rounds of published concentration figures, three thrift positions and the model in Proposition 4 gives $1,721–1,746 million at baseline. Doubling the tolerances restores additional buyer cases.
+## How much moved with the offices?
 
-## 为什么剥离网点的原存款会算错银行并购后的市场集中度？
+The 33 original local calculations cover ten US orders. Among 22 comparable markets, quoted transfers and the historical deposits at linked offices fit the share and HHI change 21 and 14 times respectively. Excluding the seven BB&T markets leaves 14 and 13. Requiring the final level as well gives 19 and 12 across all 22. The sample is selected.
 
-美国银行并购审查里，客户名下的多个账户可能一起划走。买家在当地已有多少业务，也会改变赫芬达尔–赫希曼指数（HHI）。这里用同一笔交易在不同市场的数字交叉筛选买家。对公开数字能共同满足的条件、换口径后的变化和无法同时拟合的个案，论文分别给出检验。
+For a separate 2015 sale in Walla Walla, hide the buyer and the transfer amount. The concentration and share figures with a fixed bank roster give a transfer between $26.992 million and $28.004 million, to three decimals. The only old office balance inside is $27.369 million in Dayton. The arithmetic identifies a buyer with zero prior deposits. Later records supply the name, HomeStreet. [Amount bounds](extension/walla_inverse.csv) · [Three offices](extension/walla_sites.csv) · [Linkage](extension/walla_check.csv)
+
+## 银行并购时，能从市场集中度反推出网点卖给了谁吗？
+
+假定同一家银行接手整包业务，七个市场交叉核对就能找到真实买家。可只要温斯顿塞勒姆和达勒姆各有一家网点交给别的银行，另一家大买家就能拿走每个市场至少 95.096% 的出售额，所有集中度数字都原样保留。论文算出需要分出去的最低比例，证明了多披露一项份额立方和在这笔交易中有多大用处，也给出两边都拆分时立方和仍会失效的整数例子。
 
 ## Reproduce the results
 
-Use CPython 3.12 and the standard library. From the repository root run
+Run both commands from the repository root with CPython 3.12 and the standard library.
 
 ```sh
 python -B -S replicate.py
-python -B -S replicate.py --rebuild --output independent
+python -B -S reconstruct.py
 ```
 
-The default command regenerates and compares all 17 result files and the LaTeX tables in memory. The second command reads only inputs, computes the same outputs and writes them into a new or empty directory. Both commands check acceptance witnesses and run a second quadratic optimization check. Do not disable Python assertions.
+The first checks the original 17 tables and LaTeX exhibits. The second checks all 13 additional tables, compares the two algorithms on 88 baseline decisions and verifies the seven common-input examples. [Instructions for fresh outputs, input extraction and typesetting](REPLICATION.md) · [File checksums](SHA256SUMS)
 
-[Data and conventions](DATA.md) gives sources, scope, geometry, known limitations, branch matching and instructions for checking the archived FDIC queries. No online access is needed for the main run. The release does not redistribute the full reports or the raw state datasets.
+### Selected baseline checks
 
-To typeset a separate copy, use XeLaTeX with Times New Roman and TeX Gyre Termes Math, the packages in [the manuscript](paper.tex) and the regenerated [tables](exhibits.tex). Compile three times with shell escape disabled. The reference build used TeX Live 2024.
-
-### Selected results
-
-- [Reported versus office balances](results/comparison.csv) and [sensitivity](results/sensitivity.csv)
-- [Candidate certificates](results/candidates.csv), [market intersections](results/common.csv) and [entry thresholds](results/robustness.csv)
-- [Location matches](results/locations.csv) and [level witnesses](results/levels.csv)
-- [Buffalo bounds](results/buffalo.csv), [alternative weights](results/buffalo_wide.csv) and [other inverse cases](results/other_inverse.csv)
-- [Exclusion ranges](results/exclusions.csv), [Jackson paths](results/continuation.csv) and [diagnostics](results/diagnostics.csv)
+- [Released figures and office balances](results/comparison.csv) · [Sensitivity](results/sensitivity.csv)
+- [Individual candidates](results/candidates.csv) · [Across markets](results/common.csv) · [Entry thresholds](results/robustness.csv)
+- [Location matches](results/locations.csv) · [Level witnesses](results/levels.csv)
+- [Buffalo bounds](results/buffalo.csv) · [Alternative weights](results/buffalo_wide.csv) · [Other inverse cases](results/other_inverse.csv)
+- [Exclusion ranges](results/exclusions.csv) · [Jackson paths](results/continuation.csv) · [Diagnostics](results/diagnostics.csv)
 
 ### Citation
 
-Nie, Zirun (2026). *What concentration figures reveal about bank divestitures*. Version 1.0, December 17. [Fixed release](https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/v1.0).
+Nie, Zirun (2026). *What concentration figures reveal about bank divestitures*. Version 2.0, December 22. [v2.0](https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/v2.0). [First release, v1.0](https://github.com/GhoulRabbit/bank-divestiture-deposits/tree/v1.0).
 
-Astra, an AI assistant, proposed the question, assembled and reconciled the public records, derived the results, built and tested the software, and drafted and revised the paper. The direct and alternative calculations are checks by the same assistant.
+Astra, an OpenAI Codex assistant, selected the question, assembled and reconciled the public records, developed the arguments and counterexamples, wrote and ran the software and cross-checks, and drafted the original and revised paper.

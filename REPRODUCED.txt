@@ -1,31 +1,35 @@
-Current typesetting, 23 pages
-paper.pdf SHA-256  854a2cf592e2f78720f96908d3ca4672770951890ca0b4f90b5db634f4f7bd5b
-paper.tex SHA-256  244507631feeb179bd2037fa63aa61adbb09517d43d9c7484a6711815f960298
+What concentration figures reveal about bank divestitures
+Version 2.0, December 22, 2026
+paper.pdf SHA-256  61bb7b1327f0713dd70b05e62d8d8811aab1a9b1c293f57b761bfc3f469b634e
+paper.tex SHA-256  d372569a0e1084d59522f94dffee38501fa845119158ffaf7fb2f3ab51872eb7
 
-Original replication record for commit a628fc0dfd5f0b51facfcd06ab8c0322fea53747
+A new directory began without the FDIC extracts and query manifests,
+result tables, LaTeX exhibits or paper PDF. Source observations were
+reconstructed from 28 original and 4 additional cached FDIC state-year
+responses. The seven regenerated inputs including both query logs
+matched the distributed files byte for byte. Order transcriptions,
+office crosswalks and other hand-coded source records were supplied.
+CPython 3.12.14, standard library, assertions enabled.
 
-Replication record, 17 December 2026
-What concentration figures reveal about bank divestitures, version 1.0
+python -B -S replicate.py --rebuild --output regen
+582 independent quadratic checks. 65 level witnesses verified.
+Wrote 17 result files and the LaTeX exhibits.
 
-Independent directory. All result CSVs, the generated exhibit file and PDF
-were removed from that copy before regeneration.
-CPython 3.12.14, site packages disabled for the calculation.
+python -B -S reconstruct.py --output extension
+Checked 88 prior decisions, 2345 reduced projections and 746 denominator probes.
+Wrote 13 files.
+
+The regenerated tables were then checked in the same fresh directory.
+
+python -B -S replicate.py
 582 independent quadratic checks. 65 level witnesses verified.
 All 17 result files and the LaTeX exhibits match byte for byte.
-All three office extracts match the frozen state responses.
-XeLaTeX, TeX Live 2024, three passes with shell escape disabled.
-All 22 pages match in extracted layout text and in a 72 dpi rendering.
-Times New Roman and TeX Gyre Termes Math embedded. Body text 12 bp.
 
-Source checks
-10 order files, 23 quarterly files and 28 FDIC queries verified by hash.
-124 numeric fields located within the recorded page ranges.
-64,582 office records checked against API response counts.
-2,920 initial records, 362 seller identifiers, 72 unmatched at the second date.
-93 of 94 positive links have a separate location check. The 96-address audit
-also includes two Virginia locations outside the scored markets and one
-zero-balance Indiana drive-through. The Mena announcement covers two offices.
-Checks performed by Astra. Transcriptions and the model are open to review.
+python -B -S reconstruct.py
+Checked 88 prior decisions, 2345 reduced projections and 746 denominator probes.
+All 13 additional files match exactly.
 
-PDF SHA-256  57cdb8c31626a2e8257c33385b6c472baddc83a938916aa0771e4eb50c2b7adf
-LaTeX SHA-256  5281541a0ecc4d08e144a1ac51175ed0b00d65eae7abeeff03e6857b5c1f51a5
+Three runs of XeLaTeX with shell escape disabled regenerated all
+35 pages. Layout text and RGB page renders at 72 dpi matched.
+All implementations and checks were by Astra. The tests address
+accounting and reproducibility. They do not verify supervisory inputs.

@@ -33,10 +33,10 @@
 {\fontsize{19bp}{23bp}\selectfont\bfseries What concentration figures reveal\\ about bank divestitures\par}
 \vspace{6pt}{\large Zirun Nie\par}
 {\small Qiuzhen College, Tsinghua University\par}
-\vspace{3pt}Version 1.0, 17 December 2026
+\vspace{3pt}Version 2.0, 22 December 2026
 \end{center}
 \noindent\textbf{Abstract.}
-A merger order reports a market share and a change in concentration. Can those two numbers identify the bank buying the divested deposits? I derive a sharp interval for the buyer's prior deposits and a finite test that remains exact under simultaneous errors in all four balances. Each of two North Carolina markets admits several local buyers. Their intersection singles out the bank that subsequently acquired the offices, even though the closest individual fit in each market selects a different bank. Across 22 markets, the quoted divestiture amount fits the share and change in 21 cases, against 14 for the original deposits at the transferred offices. Adding the final concentration level reduces those counts to 19 and 12. I use two rounds of published concentration figures to bound the amount transferred in Buffalo without fixing the balances of every rival. The bounds depend materially on reporting precision.
+Seven local markets in one bank merger single out the institution that later bought the divested offices, provided one buyer takes the entire sale. I construct a different bank that can take at least \(95.096\) percent in every market and reproduce the same concentration figures exactly. The historical buyer receives nothing. The construction holds throughout the reported transfer bands and can assign whole offices with less than 0.70 percentage point of redistribution in their weights. I derive sharp bounds on the size of a split, give a finite test for rounded disclosures, and show how higher powers of shares distinguish rival allocations. Against one buyer, powers through order \(m+1\) characterize every indistinguishable allocation to at most \(m\) buyers. For two plans with \(p_1,p_2\) recipients, the sharp order for recovery of the final multiset is \(p_1+p_2\). In a separate Washington--Oregon case, withholding both the transferred deposit amount and the buyer’s identity still leaves a single matching office and a narrow interval for the transfer.
 
 \section{Which bank took the deposits?}
 
@@ -44,13 +44,17 @@ In the Gladwin--Midland banking market in Michigan, two banks held \$91.967 mill
 
 The buyer's existing business explains the sign. A bank that already held \$255.285 million would have added the entire divestiture to that position. At the published merged share of 45.6 percent, this one change takes the implied movement in the Herfindahl--Hirschman index (HHI) from \(-25.24\) to \(+21.40\). Working backward from the reported increase gives a narrow range for the buyer's initial position. One bank in the contemporaneous deposit records falls in that range. It is Horizon Bank, which later took over the office on Jefferson Avenue in Midland \cite{horizon}.
 
-The same calculation has a less obvious use when several banks fit. Consider the SunTrust offices acquired by First Horizon. In Winston--Salem the change in concentration fits two incumbent banks. In Durham--Chapel Hill it fits seven. Picking the best fit separately misses the buyer twice. Asking for a single certificate across both markets recovers it. An anonymized zero balance has a different interpretation. In a local market, it can describe any bank with no prior business there. A second market can give that bank a name.
+One might expect a second market to settle a close call in the first. Consider the sale of SunTrust branches to First Horizon. In Winston--Salem the change in concentration fits two incumbent banks. In Durham--Chapel Hill it fits seven. Picking the closest fit separately misses the buyer twice. Requiring one certificate to fit both markets recovers it. The other five markets in the order agree.
+
+Now let two of the twenty North Carolina offices go to other institutions, one office in each market. Keep the balance assigned to the sale, the market total and every initial bank balance fixed. The remaining eighteen offices and the entire package in the other five markets can go to a different lead buyer. Even a disclosure giving the exact initial and final Herfindahl indices and the exact change in every market would be identical. The reason is visible in the two offices. In Winston--Salem the replacement starts with too little business and can give a small office to a much larger rival. In Durham it starts with too much and can give a small office to a smaller rival. Each transfer corrects the index in the required direction.
+
+This is a question about the information in a numerical release. The agreements and the subsequent ownership records tell us who actually bought the branches \cite{tr,bbdoj}. The order refers to a suitable institution in each market \cite[pp.~22--24]{bbt}. A contractual requirement of a single buyer would settle the split question directly. My counterfactual measures the work such a restriction does.
 
 I study three quantities in a remedy. The first is the sum of deposits previously booked at the offices that change hands. The second is the balance assigned to the sale for the competitive analysis. The third is the buyer's pre-existing business, at the weight used in that analysis. Even an exact match of office addresses can leave the second quantity far from the first. A household may bank at three offices and transfer all of its accounts together. The orders explain how assigning deposits by household can change the estimated effects of a sale \cite{bbt,mi,columbia}.
 
-The empirical question is how well public balance measures reproduce the agencies' own arithmetic. Pilloff \cite{pilloff} assembled divested locations from official records, banks and changes in branch ownership, and followed the performance of those offices. I use later ownership to check an inference made from earlier balances. The outcome here is a restriction on the inputs to a concentration calculation. A study of prices, service or survival would require another design. In particular, Benson et al.\ \cite{benson} find effects of geographic proximity that escape conventional concentration screens.
+The design builds on two different uses of branch records. Pilloff \cite{pilloff} followed divested locations after a sale. Here later ownership checks an inference drawn from earlier balances. Benson et al.\ \cite{benson} show why geographic proximity matters for competitive effects beyond conventional concentration screens. Nocke and Rhodes \cite{nr} study the design of remedies across markets, and Loertscher and Marx \cite{lm} analyze how a divestiture can reallocate the assets of merging firms. I ask which allocations an outside reader can reconstruct from a given calculation.
 
-The analysis has three layers. The first eliminates the market total, leaving a test that needs only the two merging balances, a transfer and a buyer. The second restores the final index using a range of possible sums of squares for the remaining competitors. The third compares the resulting restrictions with other statements in the same record. A numerical fit at the first layer can coexist with a contradiction at the third. Two adjacent markets in a single North Carolina order illustrate why these tests should stay separate.
+Sections~\ref{sec:balance}--\ref{sec:level} establish the one-buyer benchmark using 22 local markets. Section~\ref{sec:alternative} gives the exact alternative allocation. Section~\ref{sec:powers} derives a disclosure that separates the two and characterizes the residual ambiguity for any number of buyers. Section~\ref{sec:projection} treats rounded figures and indivisible offices. I then consider missing transfers, different accounting populations and internal checks on the published totals.
 
 \section{Eliminating the market total}\label{sec:balance}
 
@@ -66,7 +70,7 @@ Let \(T\) denote the total credited balance and \(H\) the sum of squared percent
    =2p^2 R,\qquad R=\frac{N}{(B-d)^2}.
 \end{equation}
 A buyer already in the market adds \(2\cdot10^4cd/T^2\) points relative to entry. For several recipients with initial stocks \(c_j\) and transfers \(d_j\) summing to \(d\), the last term \(cd\) in \(N\) becomes
-\(\sum_j c_jd_j-\sum_{i<j}d_i d_j\). Splitting a package therefore affects even the sign test. The results below concern one buyer per local calculation.
+\(\sum_j c_jd_j-\sum_{i<j}d_i d_j\). Splitting a package therefore affects even the sign test. Sections~\ref{sec:balance}--\ref{sec:level} use one buyer per local calculation. Section~\ref{sec:alternative} relaxes that restriction.
 
 Call \eqref{eq:cancel} the reduced equation. It deliberately leaves the rest of the balance sheet unspecified. For example, it could give a total \(T=100x/p\) below \(B+c\). Section~\ref{sec:level} supplies the missing accounting restrictions.
 
@@ -89,7 +93,7 @@ For each extremum it suffices to evaluate the endpoints of \(D\) and the positiv
 Solving \eqref{eq:cancel} for \(c\) gives \eqref{eq:stock}. Its derivative in \(k\) is \(x^2/d>0\). Differentiation in \(d\) gives the stated equation. The continuous image of the rectangle \(D\times K\) is connected, so every intermediate value occurs. Each \(k\) in the rectangle itself comes from an admissible \(p,h\).
 \end{proof}
 
-In Gladwin--Midland, take total widths of a tenth of a million for the transfer, a tenth of a percentage point for the share and two points for the change. The interval is \([246.830,259.414]\). In Cadillac the same calculation gives a signed upper endpoint of \(-0.0227\). The economically admissible set there is empty. Replacing a negative estimate by zero would conceal a useful diagnostic.
+For Gladwin--Midland, use half-widths of \$0.05 million on the transfer, \(0.05\) percentage point on the share and one point on the change. The interval is \([246.830,259.414]\). In Cadillac the same calculation gives a signed upper endpoint of \(-0.0227\). The economically admissible set there is empty. Replacing a negative estimate by zero would conceal a useful diagnostic.
 
 \subsection{An exact test when all balances are uncertain}
 
@@ -274,6 +278,275 @@ In Belfast the merger involved a \$17.761 million office, of which the order ass
 \]
 Keeping it instead gives the merged balance \(a+b-d\) and total \(T_0\). Both formulas decrease in \(d\) over the reported range. Under rebooking the final index ranges from 3915.44 to 3917.28. Retention puts it between 3923.65 and 3926.23. The order gives 3916 and a 53.1 percent share. The rebooking share is between 53.071 and 53.085 percent. The distinction here is a change of denominator as well as a change of numerator.
 
+\section{A different buyer with precisely the same HHI}\label{sec:alternative}
+
+Suppose a single buyer with credited stock \(c_*\) would take \(d\). A second plan gives \((1-t)d\) to a lead with initial stock \(c\), and \(td\) to another bank with stock \(r\). Both plans start with the same banks. Their indices agree exactly when
+\begin{equation}\label{eq:substitute}
+ f_d(t)=c+(r-c)t-dt(1-t)=c_* .
+\end{equation}
+Indeed the difference between their final HHIs is \(2(100/T)^2d(f_d(t)-c_*)\). The first two terms in \(f_d\) give the average initial balance, weighted by the two transfers. Splitting the transfer removes a cross product. The last term measures the resulting reduction in units of buyer stock.
+
+\begin{proposition}\label{pr:exact}
+Let \(d\in[l,u]\) with \(0<l\le u\), and allow \(0\le t\le e\le 1/2\). Write \(m_d=\min f_d(t)\) and \(M_d=\max f_d(t)\) on this fraction interval. At every amount some allocation matches the reference exactly if and only if
+\[
+                     m_l\le c_*\le M_u .
+\]
+A match exists at some amount if and only if \(m_u\le c_*\le M_l\). The minimum uses \((d+c-r)/(2d)\) clipped to the fraction interval. The maximum uses an endpoint.
+\end{proposition}
+
+\begin{proof}
+Both extrema decrease weakly with \(d\), since each \(f_d(t)\) does. For the first claim intersect the intervals \([m_d,M_d]\). For the second take their union, which is connected since each contains \(c\). Differentiation gives the extrema.
+\end{proof}
+
+The inequalities allow the fraction to vary with the amount. If the second bank may also vary, use the smallest stock for the lower limit and the largest for the upper limit. The intervals for different banks again contain \(c\). For one common lead the required cap is the largest local requirement. For two common names one must take that maximum \emph{before} minimizing over the second name.
+
+\subsection{The two offices}
+
+First Tennessee, certificate 4977, is the reference. Substitute First National Bank of Pennsylvania, certificate 7888. Both start at zero in each of the five Virginia and Georgia markets, so they can be interchanged there. In Winston--Salem they hold 524.471 and 455.388 respectively. Give the small share to Wells Fargo, with 2413.706. The equation to be solved is
+\begin{equation}\label{eq:winston}
+         69.083=(1958.318-d)t+dt^2,\qquad 577.75\le d\le577.85 .
+\end{equation}
+The right side increases in \(t\) and decreases in \(d\). The positive root runs from \(0.0490333913\) to \(0.0490366359\), to ten decimal places. In Durham the reference holds 110.696 and the new lead 166.236. With CresCom Bank holding 28.154, solve
+\[
+         55.540=(138.082+d)t-dt^2,\qquad 1050\le d\le1150 .
+\]
+The smaller root falls from \(0.0488572160\) to \(0.0449198598\).
+
+\begin{table}[htbp]
+\centering
+\caption{A reallocation that preserves both local indices}\label{tab:swap}
+{\tbl
+\begin{tabular}{llrrr}
+\toprule
+Market & Buyer & Initial & Reference addition & Alternative addition\\
+\midrule
+Winston--Salem & First Tennessee & 524.471 & 577.800 & 0\\
+ & First National & 455.388 & 0 & 549.468\\
+ & Wells Fargo & 2413.706 & 0 & 28.332\\
+\addlinespace
+Durham & First Tennessee & 110.696 & 1100.000 & 0\\
+ & First National & 166.236 & 0 & 1048.513\\
+ & CresCom & 28.154 & 0 & 51.487\\
+\bottomrule
+\end{tabular}}
+\tnote{Millions of dollars, at the centers of the transfer bands. The equalities use the roots before rounding. These examples compare two allocations at fixed inputs. The seven simultaneous fits to the released bands use the amounts and totals in \texttt{witnesses.csv}, including 1120.964 in Durham.}
+\end{table}
+
+How much freedom in the customer balances does this require? Give the small recipient the single office with identifier 190731 in Winston--Salem and 190706 in Durham. In each market let \(w_i\) be the initial office balance divided by the sum at the transferred offices. Let \(v_i\) be its fraction of the credited sale. To change a proper subset's weight from \(w\) to \(t\) requires at least \(|w-t|\) in total variation, \(\frac12\sum_i|v_i-w_i|\). Moving that much mass between the subset and its complement attains the bound.
+
+The two selected shares are \(35.045/626.988\) and \(54.092/1041.841\). Subtracting the minimum root in each case gives required redistributions of at most \(0.68609\) and \(0.69998\) percentage point, respectively. The same secondary buyers and offices work throughout the two amount bands. There is no need to divide an office between buyers.
+
+The exact construction uses continuous balances. If a total lies on a thousand-dollar grid, round the small transfer to the nearest grid point and give the remainder to the lead. Writing \(y=td\) and \(q=0.0005\) million, the absolute HHI discrepancy is at most
+\[
+    2(100/T)^2\bigl(|r-c-d+2y|q+q^2\bigr)<0.00006
+\]
+in either market under the share bands. This follows by expanding the two squares at \(y\) and using \(100/T\le p_+/(B-u)\). An arbitrarily small discrepancy may matter at a display boundary.
+
+\subsection{How small can the split be?}
+
+\begin{proposition}\label{pr:sharp}
+Under the credited stocks of Section~\ref{sec:level}, the least common fraction cap permitting a different lead to reproduce the single-buyer BB\&T calculations at every amount is the positive root of \eqref{eq:winston} at \(577.85\). This holds for any number of secondary recipients. At a cap of five percent, the least common total variation budget for whole offices is
+\[
+                 \frac{35.045}{626.988}-t_{577.75}=0.00686082\ldots,
+\]
+where \(t_d\) denotes the root of \eqref{eq:winston}.
+\end{proposition}
+
+\begin{proof}
+For a lead of stock \(c\), let \(r_{\max}\) be the largest other eligible stock in the market. If a fraction of at most \(e\) goes elsewhere, every effective buyer stock lies between
+\begin{equation}\label{eq:outside}
+ c-(c+u)e+ue^2/2
+ \quad\text{and}\quad
+ \max\{c,\ c+(r_{\max}-c)e-le(1-e)\}.
+\end{equation}
+For the lower bound discard the nonnegative initial-stock contributions and the own squares of all secondary transfers, retaining the lead's square. The result decreases with the total secondary fraction up to \(e\) and decreases in the amount. For the upper bound concentrate all secondary deposits at the largest rival and apply Proposition~\ref{pr:exact}.
+
+Use \(e=1/20\) and intersect these necessary tests across the seven markets. Of the 33 certificates with any positive stock and one outside class, only 4977 and 7888 survive. The file \texttt{moment\_exclusions.csv} gives the failing markets even with the wider tolerance in Section~\ref{sec:powers}. For 7888, Wells Fargo maximizes the upper bound at the upper Winston--Salem amount as well. Hence the root at that amount is necessary. The preceding construction attains it.
+
+At the low Winston--Salem amount only Wells Fargo can serve as the sole second recipient within five percent. The nearest proper subtotal to the required transfer is 35.045. The smallest office is 17.899 and the next is 35.045. Any use of two or more secondary offices requires redistribution of at least \((17.899+35.045)/626.988-0.05\). The proposed lower bound follows. To attain it keep the Winston--Salem assignment and replace CresCom in Durham by Carter Bank \& Trust with 37.425. The extreme Durham fractions are \(0.04527426\) and \(0.04927827\), requiring less than \(0.006646\) in total variation.
+\end{proof}
+
+If the choice of the Durham partner may depend on the amount, both minima are attainable together. Use Woodforest National Bank (4.464) up to 1100 and First Bank (45.262) above 1100. The four endpoint calculations in \texttt{assignments.csv} put the fractions between \(0.04557\) and \(0.04782\). A different restriction has much greater force. Requiring the same two certificates across markets raises the least uniform cap to \(13.56911\) percent. The pair is Piedmont Federal Savings Bank at its half-weighted stock and Wells Fargo. Here and below these are allocations of credited dollars. A bank-specific change in the treatment of transferred accounts requires a new calculation.
+
+The same enumeration in the two Indiana markets gives a uniform cap of \(5.40873\) percent for one local partner. State Bank of Medora and Jackson County Bank can reproduce the sale to German American. In the five Michigan markets no other common lead works even at one half with one partner per market. These comparisons use the linked buyer as the reference, including when its calculated HHI falls outside a reporting band.
+
+\subsection{What the equality leaves open}
+
+The constructed alternatives preserve any inconsistency already present in the single-buyer inputs. In Eastern Shore, Martinsville and Lumpkin the entire quote interval exceeds the local book \(b\). Both allocations use the credited-transfer interpretation in Section~\ref{sec:balance}. In Durham the fixed roster contains sixteen positive rivals plus four credit unions. The order reports nineteen other institutions after the remedy. The alternative changes no initial bank into an entrant there.
+
+There is a separate discrepancy before the Winston--Salem remedy. A credited merging balance of \(24702.512\) and a reported \(80.2\) percent share require an unadjusted denominator of at least \(100(24702.512)/80.25=30781.9464\ldots\). Even at that floor, the sum of the squared balances in the reconstructed bank roster gives at most \(6519.954\) HHI points, below the lower limit \(6520\) for a printed \(6521\) \cite[pp.~22--23]{bbt}. Reducing other balances only reduces the available numerator. This rejects an explanation relying solely on such reductions at the stated weights. The calculations here match a specified set of numbers in the order, leaving the underlying supervisory roster unresolved.
+
+\section{What another power of market shares reveals}\label{sec:powers}
+
+A disclosure can separate the plans without naming a bank. For the final balances \(z_i\), define \(H_k=\sum_i(100z_i/T)^k\). Thus \(H_2\) is the HHI and \(H_3\) gives extra weight to large positions. The family of power indices is familiar in concentration measurement \cite{hk}. Here the useful property is that each recipient contributes the difference of two powers.
+
+Consider one recipient of \(d\) against two recipients of \(u,v>0\), with \(u+v=d\). Their initial positions are \(c_*\) against \(c,r\). When \(H_2\) agrees, substitute \(c_*=(uc+vr-uv)/d\) in the difference of cubic increments. Expansion gives
+\begin{equation}\label{eq:cubic}
+ H_3^{\rm split}-H_3^{\rm single}
+ =\left(\frac{100}{T}\right)^3 \frac{3uv}{d}
+                 (c-r+u)(c-r-v).
+\end{equation}
+The two ways this can vanish have a simple meaning. If \(c+u=r\), the first buyer ends exactly where the next one starts. The two increments telescope in every power. The other root reverses their order.
+
+\begin{theorem}\label{th:chains}
+Fix the initial roster, the merging balances, \(T\) and \(d>0\). Compare a single transfer at \(c_*\) with at most \(m\) positive transfers \(x_j\) at stocks \(c_j\). Equality of \(H_2,\ldots,H_{m+1}\) is equivalent to the following condition. After reordering the transfers, the intervals
+\[
+                         [c_j,c_j+x_j]
+\]
+tile \([c_*,c_*+d]\) end to end with disjoint interiors. In this case the final multisets of balances coincide. For each \(m\ge1\) and each \(\eta>0\), powers through order \(m\) alone can fail to distinguish different final multisets even when one of the \(m\) buyers takes more than \((1-\eta)d\).
+\end{theorem}
+
+\begin{proof}
+Discard zero transfers and write \(s\le m\) for those left. Cancel unaffected terms and put the negative terms on the opposite sides. The lists
+\[
+             (c_*+d,c_1,\ldots,c_s),\qquad
+             (c_*,c_1+x_1,\ldots,c_s+x_s)
+\]
+have equal power sums through \(s+1\). The first power agrees by conservation of deposits. For a list with power sums \(P_i\), the elementary symmetric functions follow from \(e_0=1\) and
+\[
+              k e_k=\sum_{i=1}^k(-1)^{i-1}e_{k-i}P_i .
+\]
+This identity follows by differentiating \(\prod_j(1+z_j t)\) and comparing coefficients after division by the product. The two monic polynomials with the listed roots coincide.
+
+Consequently the directed edges \(c_j\to c_j+x_j\) have one excess departure at \(c_*\), one excess arrival at \(c_*+d\), and balanced counts elsewhere. All edges point strictly upward. Starting at \(c_*\), follow edges to the sink. After subtracting this path a nonempty balanced set would have an edge starting at its least vertex with no incoming edge there. Thus the path uses every edge. Conversely, a path telescopes for every function of the balances.
+
+For sharpness use the classical constant-term construction for equal power sums \cite[eq.~(2)]{pte}. Choose \(0<\lambda_0<\cdots<\lambda_m\) with one gap exceeding \((1-\eta)(\lambda_m-\lambda_0)\). Let \(g(X)=\prod_i(X-\lambda_i)\). For sufficiently small nonzero \(\epsilon\), \(g(X)=\epsilon\) has one real root \(\mu_i\) close to each \(\lambda_i\), by the nonzero derivative there. Its root list agrees in power sums with the original through \(m\) and differs at \(m+1\), by the same recursion.
+
+Put a bank at \(\lambda_0\) and banks at \(\mu_0,\ldots,\mu_{m-1}\) in one initial roster. The single sale moves \(\lambda_0\) to \(\mu_m\). The alternative moves \(\mu_{i-1}\) to \(\lambda_i\) for \(1\le i\le m\). All increments are positive and their totals agree by the first power. The two final lists are exactly the lists above, and continuity preserves the strict gap inequality for the largest transfer relative to \(d=\mu_m-\lambda_0\). Choose the selling balance larger than \(d\) and any positive other merging balance.
+\end{proof}
+
+Even disclosure of every power can leave buyer identities unresolved. For example, two banks starting at 4 and 7 can receive 3 and 5, in place of a single transfer of 8 to the first. Either way the final positions are 7 and 12. Conversely, a rival plan that has no buyer starting at \(c_*\) fails at least one test in Theorem~\ref{th:chains}. This conclusion concerns the credited balance, which several certificates may share.
+
+\subsection{A separation bound that survives rounding}
+
+The number of secondary institutions might itself be unknown. A useful bound follows by treating each transferred dollar as a point along the buyer's growing balance. Choose a buyer with probability \(x_j/d\) and then draw \(X\) uniformly on \([c_j,c_j+x_j]\). Integration gives the change contributed by the recipients to the unscaled \(k\)-th power sum as \(kd\,\mathbb E[X^{k-1}]\). Thus the second and third indices measure a mean and a second moment once the common terms are removed.
+
+Let the single transfer have mean \(\mu=c_*+d/2\) and variance \(d^2/12\). Suppose a rival plan starts its lead at \(c\), leaves fraction \(0<t\le e\) to everyone else, and has mean \(\mu+\delta\). Put \(\alpha=100/T\). Denote rival minus reference by \(\Delta\), so \(\delta=\Delta H_2/(2d\alpha^2)\). Writing \(s=c_*-c+\delta\), we have
+\begin{equation}\label{eq:variance}
+ \frac{\Delta H_3}{3d\alpha^3}
+ \ \ge\ 2\mu\delta+\delta^2+
+       \frac{1-t}{t}s^2+(1-t)sd-\frac{t^3d^2}{12}.
+\end{equation}
+Indeed the lead has weight \(1-t\), mean \(c+(1-t)d/2\) and variance \((1-t)^2d^2/12\). The between-group variance is \((1-t)(s+td/2)^2/t\). Retain it and the lead's contribution to within-group variance. Subtract \(d^2/12\) and add the change in squared means to obtain \eqref{eq:variance}. The discarded within-group variance is nonnegative for any number of secondary buyers.
+
+\begin{proposition}\label{pr:powerbound}
+Keep the seven initial markets, denominators and amounts common to both plans, within the share and amount bands. If the reference is 4977 and the lead receives at least 95 percent in each market, a different lead satisfying \(|\Delta H_2|\le0.25\) in every market must increase \(H_3\) in Winston--Salem by more than \(2.11\) cubic percentage points.
+\end{proposition}
+
+\begin{proof}
+At each market let \(\alpha_0=p_-/(B-l)\) and \(z=0.25/(2l\alpha_0^2)\). Enlarge both ends of \eqref{eq:outside} by \(z\) because \(|\delta|\le z\). The intersection leaves only 7888 besides the reference. In Winston--Salem, \(z<20.894\), so \(s\ge s_0=69.083-z>0\) and a zero split is excluded. With \(M=524.471+u/2\) and \(e=0.05\), \eqref{eq:variance} gives
+\[
+  \Delta H_3\ \ge\
+  3l\alpha_0^3\left(\frac{1-e}{e}s_0^2+(1-e)s_0l
+                  -\frac{e^3u^2}{12}-2Mz\right)>2.11 .
+\]
+The unrounded bound is computed in \texttt{cubic\_bounds.csv}.
+\end{proof}
+
+For example, common rounding cells of width \(0.25\) in \(H_2\) and one unit in \(H_3\) suffice to distinguish the lead in this experiment. At exact equality in \(H_2\) the lower bound exceeds 7.42. These comparisons fix the denominator and amount across plans. If a reader knows only broad intervals and allows each plan to choose its own inputs, the following projection addresses that different question for the conventional indices.
+
+\subsection{When both sales can be split}
+
+The same argument gives a sharp answer for two general plans. In this comparison labels matter. Two spectra may agree even though every bank receiving money under one plan gets nothing under the other.
+
+\begin{theorem}\label{th:cycle}
+Suppose one plan makes at most \(p_1\) positive transfers and the other at most \(p_2\), with \(p_1,p_2\ge1\). Keep the same roster, merging balances, total and sale amount. Equality of the power sums through order \(n=p_1+p_2\) forces identical multisets of final balances. This order is sharp even with disjoint recipient lists and a lead taking more than \(1-\eta\) of the sale on each side, for any \(\eta>0\).
+\end{theorem}
+
+\begin{proof}
+At most \(n\) banks receive money in either plan. Cancel the balances of every other bank and use the recursion in Theorem~\ref{th:chains} on the remaining lists.
+
+For sharpness take the two nearby lists \((\lambda_i)\) and \((\mu_i)\) from the constant-term construction, now of length \(n\). Use a cyclic order of the indices that climbs from \(0\) to \(n-1\) in \(p_1\) steps and descends to \(0\) in \(p_2\) steps. To make it, choose \(p_1-1\) interior indices for the ascent, and put the remaining ones on the descent. Let \(\sigma(i)\) denote the next index. Give bank \(i\) initial balance \(\min\{\mu_i,\lambda_{\sigma(i)}\}\). Its final balances in the two plans are \(\lambda_{\sigma(i)}\) and \(\mu_i\), respectively. For sufficiently small perturbations each ascent makes a positive transfer under the first plan alone, and each descent under the second alone. The total transfers agree by equality of the first sums. Both final lists match through power \(n-1\) and differ at \(n\).
+
+As the perturbation goes to zero, each plan's total tends to \(\lambda_{n-1}-\lambda_0\). Each path crosses the largest gap once. Taking this gap large enough relative to the others and then the perturbation small gives the asserted lead shares.
+\end{proof}
+
+Consider four banks with initial deposits of \(1,39,41,1599\). The first plan gives them \((0,42,1638,0)\) and the second gives them \((1638,0,0,42)\). Each lead takes \(97.5\) percent. Center the final lists at 840. Their entries become
+\[
+       \{-839,-759,759,839\},\qquad \{-801,-799,799,801\}.
+\]
+Symmetry matches the odd powers about 840, and \(839^2+759^2=801^2+799^2\). The first three raw sums agree and the fourth differs. A cubic disclosure therefore separates the specific Winston--Salem plans without resolving every two-against-two comparison.
+
+\section{Sharp tests with rounded disclosures}\label{sec:projection}
+
+A reader comparing two explanations of a rounded release can give each its own values inside the reporting bands. This makes it easier to fit a second lead. A restriction to whole offices can move the answer in the other direction. Both effects can be measured without choosing a tolerance for the numerical solver.
+
+\subsection{A projection onto market size}
+
+Let \(x_j\ge0\) be the additions to eligible buyers, with total \(d=\sum_jx_j\). Write \(L\) for the total stock of all known banks before the merger and \(Q_0\) for their sum of squares, now including \(a^2+b^2\). Let \(n\) unobserved competitors have total \(W=T-L\) and receive none of the transfer. Define
+\[
+ Z(\symbfit{x})=ab-Bd+\tfrac12d^2+
+               \sum_j(c_jx_j+\tfrac12 x_j^2).
+\]
+Twice \(Z\) is the change in the unscaled sum of squares. Write \(\symbfit{x}\) for the vector of additions, \(\symbfit{c}\) for their initial stocks and \(\symbf{1}\) for the vector of ones. Use subscripts \(-,+\) for the endpoints of the reporting bands on the merged percentage share \(p\), HHI change \(h\) and final HHI \(J\). The share imposes \(B-p_+T/100\le d\le B-p_-T/100\). For \(n>0\) require \(T\ge L\). By Lemma~\ref{le:moment}, \(Z\) must lie in the intersection of
+\begin{equation}\label{eq:target}
+\begin{aligned}
+ &\left[h_-T^2/20000,\ h_+T^2/20000\right],\\
+ &\left[J_-T^2/20000-(Q_0+W^2)/2,\
+          J_+T^2/20000-(Q_0+W^2/n)/2\right].
+\end{aligned}
+\end{equation}
+When \(n=0\), set \(T=L\) and both residual terms to zero. The reduced calculation uses only the first interval and the share restriction, without the roster bound on \(T\).
+
+\begin{theorem}\label{th:projection}
+Assume rational inputs, \(p_->0\), and \(0<l\le d\le u<B\). Suppose the allocations at each \(T\) are specified by finitely many systems of weak linear inequalities, each with fixed rational coefficient matrix and right side affine in \(T\) over the rationals. The set of feasible totals is a finite union of closed intervals, possibly singletons, with endpoints of degree at most two. Feasibility can be decided with rational arithmetic and comparisons of quadratic roots.
+\end{theorem}
+
+\begin{proof}
+Work with one system at a time. The share and amount bounds put \(T\) in a compact positive interval. Every nonempty allocation polytope is compact, and its continuous image under \(Z\) is an interval. Its upper endpoint occurs at a vertex by convexity. Enumerate full-rank systems of active rows to obtain each such vertex as an affine function of \(T\), retaining the interval on which the candidate is feasible.
+
+For the lower endpoint the Hessian is \(I+\symbf{1}\symbf{1}^\top\), which is positive definite. At the minimizer take independent active rows \(A\) spanning all the active rows. A sufficiently short step in either direction in \(\ker A\) is feasible. The gradient is therefore in the row span of \(A\). Solve
+\[
+ \begin{pmatrix}I+\symbf{1}\symbf{1}^\top&A^\top\\ A&0\end{pmatrix}
+ \binom{\symbfit{x}}{\lambda}
+ =\binom{B\symbf{1}-\symbfit{c}}{b_0+b_1T}
+\]
+for each independent row set, including the empty set. Positive definiteness on \(\ker A\) and full row rank give invertibility. This produces affine candidates again. A feasible extra candidate can never lower the value below the true minimum. This observation avoids a separate test of multiplier signs. Affine solutions on active regions are standard in parametric quadratic programming \cite{mpqp}.
+
+First require each lower endpoint in \eqref{eq:target} to be at most each upper endpoint. Then require some feasible lower candidate to lie below or at both upper endpoints and some feasible upper candidate above or at both lower endpoints. The candidates may differ because the image is an interval. The tests use only quadratic inequalities after substitution. Unite the results over the finitely many systems. Taking the union before comparing the extrema could fill a gap between disjoint policies.
+\end{proof}
+
+In the implementation, a real irrational endpoint is stored by its primitive quadratic with positive leading term and its root sign. Equality is checked before rational enclosures are refined. This retains isolated feasible points. The test reproduces all 88 single-buyer outcomes from the two transfer measures and two radii in Section~\ref{sec:level}. A separate calculation checks the feasible interval at fixed \(T\) directly on the edges and interior of a two-dimensional polygon.
+
+\subsection{Computing the least split}
+
+Write \(N_0=(a-d)(b-d)+cd\). Allow up to \(m\ge1\) other buyers, including \(m\) possible entrants with zero prior balances. With at most fraction \(e\le1/2\) outside the lead, the exact extrema for fixed \(d\) are
+\begin{align}
+ Z_{\min}&=N_0-(c+d)ed+\frac{1+1/m}{2}e^2d^2,\label{eq:min}\\
+ Z_{\max}&=N_0+\max\{0,(r_{\max}-c-d)ed+e^2d^2\}.\label{eq:max}
+\end{align}
+For the minimum, distribute the outside amount equally across zero-stock recipients. Its sum of squares is then least, and differentiation shows that the full allowance minimizes \(Z\). For the maximum put the entire outside amount at the largest other bank and use convexity in that amount. Each fixed choice of recipients allows a continuous path back to the unsplit sale, so the attainable values fill the interval. This model permits new institutions. An order limiting the number of entrants requires a different choice of support.
+
+For a named partner and a fraction interval \([s_0,s_1]\), evaluate \(N_0+(r-c-d)td+t^2d^2\) at both ends and, for the minimum, at \(td=(c+d-r)/2\) when admissible. The latter gives \(N_0-(c+d-r)^2/4\) on a subinterval of \(d\). Every resulting curve is convex quadratic in \(d\). At fixed \(T\), check the two ends of each clipped amount interval and the stationary point if inside. This gives the small systems used by the program.
+
+For the whole-office calculation condition on the linked list and give each office its initial fraction of the total. Enumerate every proper subset of offices for the partner and include the all-to-lead option. Under a total variation allowance \(\tau\), a subset of weight \(w\) uses the fraction interval \([w-\tau,w+\tau]\cap[0,e]\). The mass transfer argument of Section~\ref{sec:alternative} proves exactness. This exercise uses the later list to define the package. It tests how much the choice of weights matters once those offices are known.
+
+\begin{table}[htbp]
+\centering
+\caption{Minimum fraction outside the lead, in percent of each local transfer}\label{tab:entry}
+{\tbl
+\begin{tabular}{lrrr}
+\toprule
+Requirement & Indiana & BB\&T & Michigan\\
+\midrule
+Rounded share and change & 3.32008 & 1.73415 & 0.01014\\
+Add final level and roster & 3.32008 & 2.67721 & 0.01014\\
+Allow two secondary buyers with level & 3.32008 & 2.66102 & 0.01014\\
+Whole offices, pro rata, with level & 9.46798 & 5.19196 & None\\
+Same exact HHI at every amount & 5.40873 & 4.90366 & None\\
+\bottomrule
+\end{tabular}}
+\tnote{Indiana and BB\&T require the first lead other than the linked one. Michigan's first four rows ask for any lead, since Cadillac rejects every unsplit calculation. The last row asks for a different lead in all three orders. Each row allows one secondary buyer per market except where indicated. None means no solution through 50 percent. The last row holds inputs fixed across plans. The preceding rows let each plan use the reporting bands.}
+\end{table}
+
+The lead must carry one certificate across an order's panel markets. The comparison uses all positive-stock certificates in their union and one outside class. Reduced tests allow either weight for each eligible thrift. Level tests use the weights of Section~\ref{sec:level}. The first four rows of Table~\ref{tab:entry} retain the baseline quote bands even when the buyer receives a whole office. Bisection locates the first feasible fraction to within \(10^{-9}\), with an exact check on each side. The pro rata calculation instead gives a rational minimum directly.
+
+Durham determines the first BB\&T alternative in the rounded tests. The lead is again 7888. In Winston--Salem it fits on its own, whereas its Durham position is too large. At the level threshold the Durham partner enters with zero stock. Restricting that partner to incumbents slightly raises the threshold to \(2.68688\) percent. The first pro rata allocation sends office 190706 to a second bank and leaves the other ten with the new lead.
+
+In Michigan, a small split lowers the change enough to reconcile Cadillac. The lead is Horizon in all five markets and the marginal partner is a new entrant. Restricting the partner to incumbents gives Honor Bank at \(0.01112\) percent. With the historical office weights, even the best subset fails. Keeping the three offices intact requires a redistribution of at least \(7.82292\) percentage points, to the precision shown. The first feasible subset places office 226418, initially \(86.611/224.863\) of the total, with Fifth Third. The very small continuous solution is a sensitivity calculation. The linked offices all went to Horizon.
+
+No allocation passes the level test in Macon or Colusa in either of the two flexible specifications. In Colusa the share already fails, whatever the allocation. A buyer split leaves the merged balance \(B-d\) unchanged. The six-market Columbia block in the replication files is a common-lead diagnostic only, given its two actual recipients.
+
 \section{How much went with the offices?}\label{sec:omitted}
 
 When the amount is missing, fixing \(c\) can leave two very different solutions. Rearranging \eqref{eq:cancel} at \(k=h/(2p^2)\) gives
@@ -303,6 +576,38 @@ In Mena both roots are positive and below the seller's \$66.410 million. The sma
 In Greene County the order explicitly assumes an out-of-market buyer \cite[note 26]{greene}. The small root gives \$32.57--34.03 million. The linked offices at their initial balances total \$33.638 million, and Apex's announcement puts them at \$34 million \cite{apex}. But Apex had acquired American Patriot in December 2016, after the June 2016 deposit snapshot. Crediting the buyer with American Patriot's initial \$58.244 million changes the smaller interval to \$50.14--52.70 million. Neither root then fits the final index under the same roster with two qualifying credit unions. The order's calculation and a buyer's position at closing can describe different objects.
 
 Among the appendix cases, the Detroit and Ontario site sums fit the reduced calculation. Grand Rapids and Petoskey miss it. The very wide Detroit interval also shows why passing a test can carry little information about the amount.
+
+\subsection{Finding an office with the amount withheld}\label{sec:walla}
+
+The 2015 Banner--Starbuck order provides a separate check outside the 22 markets. The exercise is retrospective. The settlement and the location were public. I withhold the quoted transfer and later ownership from the calculation, leaving the commitment to sell one AmericanWest office, a merged share of \(34.6\) percent, a change of \(327\) points and a final level of \(2367\) \cite[pp.~6, 9--10]{banner}. I retain the usual display widths and the two qualifying credit unions.
+
+For the local market I take the June 2014 Washington offices in Walla Walla and Columbia counties, and the Oregon offices in Milton-Freewater in Umatilla County. All Columbia County records in the extract are in Dayton. This is a town-level implementation of the order's geographic description. The two merging positions are \(382.502\) and \(111.150\) in a bank total of \(1228.775\). Before adding the credit unions the reconstructed initial index is \(2401.039\). The unremedied increase is \(563.156\), giving \(2964.194\). The seller's reconstructed share \(9.04559\) percent misses the lower edge for the printed \(9.1\) by \(0.00441\) percentage point. I keep that discrepancy visible and use the three post-remedy figures for the inversion.
+
+First let the amount be free, without assigning any of the seller's office balances to \(d\). The roster and share require \(d\le B-p_-L/100=69.1102375\). For \(0<d\le1\), a nonnegative buyer stock gives \(h\ge 2p_-^2(ab-B)/B^2>411\), so this range is excluded. Apply Theorem~\ref{th:projection} to each of the seven other bank stocks and to zero. Only zero survives. The sharp lower and upper limits on \(d\), rounded to six decimals, are
+\[
+                            26.991630,\qquad 28.004026 .
+\]
+For the lower limit, intersect the feasible set with \(d\le q\) and find the first feasible \(q\). For the upper limit reverse the inequality. The code checks both sides of each boundary on a grid spaced \(10^{-8}\) million.
+
+\begin{table}[htbp]
+\centering
+\caption{The three AmericanWest offices before the sale}\label{tab:walla}
+{\tbl
+\begin{tabular}{lrrr}
+\toprule
+Town & Office identifier & Deposits & Implied buyer stock\\
+\midrule
+Waitsburg & 195604 & 12.915 & \([-381.764,-352.689]\)\\
+Dayton & 254598 & 27.369 & \([-8.617,4.290]\)\\
+Walla Walla & 365332 & 70.866 & \([165.289,169.388]\)\\
+\bottomrule
+\end{tabular}}
+\tnote{Millions of dollars. The final column uses only the share and change at the historical office amount. Negative endpoints are retained to show the distance to zero.}
+\end{table}
+
+Now impose the historical office amount. Only Dayton lies between the limits. Even without the final HHI the result is unique. Waitsburg needs a negative stock, Walla Walla needs a balance held by none of the seven rivals, and Dayton admits entry but excludes the smallest incumbent at \(22.187\). At \(d=27.369\) and \(T=1348\) the implied share is \(34.59073\), the increase \(327.48151\), and the range of final indices from the two residual balances is \(2361.69\) to \(2400.81\). The interval contains \(2367\).
+
+The withheld amount is approximately \$27.4 million. Office 254598 at 427 East Main in Dayton appears under HomeStreet Bank, certificate 32489, in June 2016. HomeStreet had no initial local balance. Washington's Division of Banks independently records the purchase at that address \cite{wafd,hmst}. The arithmetic identifies the entry status. The later records supply the name. With no restriction linking an office to the credited amount, the bounds still apply to \(d\) but give no unique street address.
 
 \subsection{Buffalo using two rounds of concentration figures}\label{sec:buff}
 
@@ -462,9 +767,9 @@ where \(Q_0\) sums the squares of the other remaining banks. The displayed share
 
 \section{What can be audited}
 
-The sale of all local branches is a revealing boundary case. If the transferred balance is the entire old local book and the buyer has no prior balance, the HHI change is exactly zero. A nonzero figure then points to a short list of inputs worth checking, including account assignment, the buyer's prior business and the treatment of residual balances. Which explanation fits can depend on another market in the same sale.
+With a fixed denominator, the sale of a bank's entire local book to one entrant leaves the HHI unchanged. Selling the same amount to two entrants lowers it. Even the sign of a change can therefore turn on a restriction that a branch count leaves open.
 
-Replication would be simpler with four items for each local calculation. These are the amount credited to the transfer, the buyer's pre-existing credited balance, the denominator before and after each adjustment, and the number of institutions included in each index. Their value is greatest when the orders give counts or rounded shares that are difficult to reconcile. This paper tests consistency under stated assumptions. It does not measure the competitive harm of a transaction or evaluate the legal disposition of an application.
+The most informative release for replication would specify the balance assigned to each recipient, its credited stock, the denominators and the treatment of all other institutions. When the allocations themselves must stay private, an additional power sum can sometimes resolve the lead. Theorem~\ref{th:chains} describes what remains hidden even with every power. These tests address reconstruction of a numerical calculation. Competitive effects, financing capacity and regulatory approval require separate evidence.
 
 \appendix
 \section{Interval checks for Jackson}\label{app:jack}
@@ -483,41 +788,48 @@ Over 112 large-\(x\) strips, the greatest upper bound on the bottom is 2109.89 o
 For \eqref{eq:cont}, take the nodes \(t_j=rj/4,\ -4\le j\le4\). At each node 72 rational bisections on \([177,210]\) give lower and upper bounds \(l_j,u_j\) on \(e(t_j)\). The monotone root on the strip \([t_j,t_{j+1}]\) stays in \([l_{j+1},u_j]\). On the large-\(x\) branch the change increases in \(e,p\) and decreases in \(d\). Its lower bound uses \(l_{j+1},p_j,d_{j+1}\), and its upper bound uses \(u_j,p_{j+1},d_j\). The residual \(w\) decreases in all four inputs, so the maximum corner of the input box gives a lower bound on \(w\). The eight baseline strips place the change between 165.74 and 166.57, with \(w>18.76\). The file \texttt{continuation.csv} gives each strip at both radii. The program verifies the inequalities before rounding the output.
 
 \section*{Acknowledgment}
-Astra, an AI assistant, proposed the question, assembled and reconciled the public records, developed the identification arguments and counterchecks, wrote the replication software, and drafted and revised the manuscript. The additional arithmetic tests were performed by the same assistant. The source record distinguishes the public numbers from the conditional inferences in the paper.
+Zirun Nie proposed a program of empirical finance research based on public data and requested a deeper investigation of the original question. Astra, an OpenAI Codex assistant, selected the question, assembled and reconciled the public records, developed the identification arguments, counterexamples and proofs, wrote and ran the replication and cross-checking programs, and drafted the manuscript and this revision.
 
-\clearpage
 \begin{thebibliography}{99}
 \setlength{\itemsep}{2bp}
 \raggedright
 \bibitem{apex} \href{https://apexbank.com/news/apex-bank-expands-in-east-tennessee-market/}{Apex Bank (2017). Expansion in the East Tennessee market}, November 17.
-\bibitem{benson} \href{https://doi.org/10.1257/mic.20220094}{Benson, D., S. Blattner, S. Grundl, Y. S. Kim and K. Onishi (2024). Concentration and geographic proximity in antitrust policy. Evidence from bank mergers}. \emph{American Economic Journal: Microeconomics} 16(3), 107--133.
 \bibitem{mena} \href{https://www.sec.gov/Archives/edgar/data/1006424/000143774918006071/ex_109570.htm}{Bear State Financial (2018). Announcement on the two Mena offices}, Exhibit 99.1.
-\bibitem{faq} \href{https://www.federalreserve.gov/bankinforeg/competitive-effects-mergers-acquisitions-faqs.htm}{Board of Governors of the Federal Reserve System. Competitive effects of bank mergers and acquisitions}, historical FAQ, questions 4--5 and 17--19.
-\bibitem{votes} \href{https://www.federalreserve.gov/aboutthefed/boardvotes2020.htm}{Board of Governors of the Federal Reserve System. Board votes, 2020}.
-\bibitem{key} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20160712a1.pdf}{Board of Governors of the Federal Reserve System. KeyCorp, FRB Order No.~2016-12}, pp.~8--10.
-\bibitem{ohorder} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20160729a1.pdf}{Board of Governors of the Federal Reserve System. Huntington Bancshares Incorporated, FRB Order No.~2016-13}, pp.~10--17.
-\bibitem{greene} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/order20171030a1.pdf}{Board of Governors of the Federal Reserve System. First Horizon National Corporation, FRB Order No.~2017-29}, pp.~7--10.
-\bibitem{ff} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20180222a.pdf}{Board of Governors of the Federal Reserve System. First Financial Bancorp, FRB Order No.~2018-07}, pp.~8--13.
+\bibitem{mpqp} \href{https://cse.lab.imtlucca.it/~bemporad/publications/papers/acc00-mpqp.pdf}{Bemporad, A., M. Morari, V. Dua and E. N. Pistikopoulos (2000). The explicit solution of model predictive control via multiparametric quadratic programming}. \emph{Proceedings of the American Control Conference}.
+\bibitem{benson} \href{https://doi.org/10.1257/mic.20220094}{Benson, D., S. Blattner, S. Grundl, Y. S. Kim and K. Onishi (2024). Concentration and geographic proximity in antitrust policy. Evidence from bank mergers}. \emph{American Economic Journal: Microeconomics} 16(3), 107--133.
 \bibitem{arvest} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/order20180402a1.pdf}{Board of Governors of the Federal Reserve System. Arvest Bank Group, FRB Order No.~2018-09}, pp.~10--11.
-\bibitem{bbt} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20191119a1.pdf}{Board of Governors of the Federal Reserve System. BB\&T Corporation, FRB Order No.~2019-16}, pp.~17--24.
-\bibitem{fc} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20191216a1.pdf}{Board of Governors of the Federal Reserve System. First Citizens BancShares, FRB Order No.~2019-17}, pp.~10--13.
 \bibitem{bangor} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20201022a1.pdf}{Board of Governors of the Federal Reserve System. Bangor Bancorp, FRB Order No.~2020-08}, pp.~5--6.
-\bibitem{mi} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20210525a1.pdf}{Board of Governors of the Federal Reserve System. Huntington Bancshares Incorporated, FRB Order No.~2021-07}, pp.~11--16, 39--40.
+\bibitem{banner} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20150903a1.pdf}{Board of Governors of the Federal Reserve System. Banner Corporation and Elements Merger Sub, FRB Order No.~2015-23}, September 3, pp.~6, 9--10.
+\bibitem{bbt} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20191119a1.pdf}{Board of Governors of the Federal Reserve System. BB\&T Corporation, FRB Order No.~2019-16}, pp.~17--24.
+\bibitem{votes} \href{https://www.federalreserve.gov/aboutthefed/boardvotes2020.htm}{Board of Governors of the Federal Reserve System. Board votes, 2020}.
 \bibitem{columbia} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20221025a1.pdf}{Board of Governors of the Federal Reserve System. Columbia Banking System, FRB Order No.~2022-20}, pp.~9--14, 34--35.
+\bibitem{faq} \href{https://www.federalreserve.gov/bankinforeg/competitive-effects-mergers-acquisitions-faqs.htm}{Board of Governors of the Federal Reserve System. Competitive effects of bank mergers and acquisitions}, historical FAQ, questions 4--5 and 17--19.
+\bibitem{fc} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20191216a1.pdf}{Board of Governors of the Federal Reserve System. First Citizens BancShares, FRB Order No.~2019-17}, pp.~10--13.
+\bibitem{ff} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20180222a.pdf}{Board of Governors of the Federal Reserve System. First Financial Bancorp, FRB Order No.~2018-07}, pp.~8--13.
+\bibitem{greene} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/order20171030a1.pdf}{Board of Governors of the Federal Reserve System. First Horizon National Corporation, FRB Order No.~2017-29}, pp.~7--10.
+\bibitem{ohorder} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20160729a1.pdf}{Board of Governors of the Federal Reserve System. Huntington Bancshares Incorporated, FRB Order No.~2016-13}, pp.~10--17.
+\bibitem{mi} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20210525a1.pdf}{Board of Governors of the Federal Reserve System. Huntington Bancshares Incorporated, FRB Order No.~2021-07}, pp.~11--16, 39--40.
+\bibitem{key} \href{https://www.federalreserve.gov/newsevents/pressreleases/files/orders20160712a1.pdf}{Board of Governors of the Federal Reserve System. KeyCorp, FRB Order No.~2016-12}, pp.~8--10.
 \bibitem{merchants} \href{https://www.sec.gov/Archives/edgar/data/887343/000119312521288971/d221969dex991.htm}{Columbia Banking System (2021). Completion of the merger with Merchants Bank of Commerce}, October 1.
 \bibitem{clo} \href{https://www.columbiabank.com/globalassets/media/documents/regulatory-update.pdf}{Columbia Banking System and Umpqua Holdings (2022). Summary of the agreement with the Department of Justice}, September 17.
-\bibitem{fdic} \href{https://banks.data.fdic.gov/bankfind-suite/SOD/summaryTables}{Federal Deposit Insurance Corporation. Summary of Deposits}, BankFind Suite, June files for selected years from 2015 through 2024.
+\bibitem{fdic} \href{https://banks.data.fdic.gov/bankfind-suite/SOD/summaryTables}{Federal Deposit Insurance Corporation. Summary of Deposits}, BankFind Suite, June files for selected years from 2014 through 2024.
 \bibitem{sel} \href{https://www.sec.gov/Archives/edgar/data/798941/000079894120000020/fcnca-20200417.htm}{First Citizens BancShares (2020). Sale to Select Bank}, Form 8-K, April 17.
 \bibitem{fcc} \href{https://www.sec.gov/Archives/edgar/data/712537/000071253716000073/fcfc_2016725xform8-kxex992.htm}{First Commonwealth Financial (2016). Ohio branch purchase}, Exhibit 99.2, July.
 \bibitem{in} \href{https://www.sec.gov/Archives/edgar/data/720002/000110465918008770/a18-5959_1ex99d1.htm}{First Financial and MainSource (2018). Sale of five Indiana locations to German American}, Exhibit 99.1.
 \bibitem{tr} \href{https://media.truist.com/First_Horizon_to_Expand_Branch_Network_in_Key_Growth_Markets}{First Horizon, SunTrust and BB\&T (2019). Agreement to transfer 30 branches}, November 8.
-\bibitem{bel} \href{https://www.sec.gov/Archives/edgar/data/765207/000076520720000075/fnlc-20201214.htm}{The First Bancorp (2020). Purchase of a Belfast office}, Form 8-K, December 14.
+\bibitem{hmst} \href{https://www.sec.gov/Archives/edgar/data/1518715/000151871516000227/R11.htm}{HomeStreet, Inc. (2015). Notes to the consolidated financial statements, business combinations}. Annual filing, Dayton branch acquisition.
 \bibitem{horizon} \href{https://d1io3yog0oux5.cloudfront.net/_aac081eb87b298b1e22c6e6d23404548/huntington/db/2846/27881/pdf/TCF_Merger.pdf}{Huntington and TCF (2021). Regulatory approvals and sale of 14 branches to Horizon Bank}, May 25.
+\bibitem{hk} \href{https://economicsnetwork.ac.uk/iree/v10n1/latreille_mackley.pdf}{Latreille, P. L. and J. Mackley. Using Excel to illustrate Hannah and Kay's concentration axioms}. \emph{International Review of Economics Education} 10(1).
+\bibitem{lm} \href{https://simonloertscher.net/wp-content/uploads/2020/04/LoertscherMarx.DivestituresJER.2019.pdf}{Loertscher, S. and L. M. Marx (2019). Mix-and-match divestitures and merger harm}. Manuscript dated May 16.
+\bibitem{nr} \href{https://www.law.northwestern.edu/research-faculty/clbe/events/antitrust/documents/nocke_merger_remedies.pdf}{Nocke, V. and A. Rhodes (2019). Merger remedies in multimarket oligopoly}. Manuscript dated September 3.
 \bibitem{nw} \href{https://www.sec.gov/Archives/edgar/data/1471265/000119312516563845/d184118dex992.htm}{Northwest Bancshares (2016). Purchase of 18 First Niagara branches}, Exhibit 99.2, April 28.
 \bibitem{occ} \href{https://www.occ.gov/topics/charters-and-licensing/weekly-bulletin/2019/wb-08182019-08242019.pdf}{Office of the Comptroller of the Currency (2019). Weekly Bulletin, August 18--24}, filing 2019-LB-BRANCHCLOSING-308784.
 \bibitem{pilloff} \href{https://www.federalreserve.gov/pubs/feds/2002/200260/200260pap.pdf}{Pilloff, S. J. (2002). What's happened at divested bank offices? An empirical analysis of antitrust divestitures in bank mergers}. Finance and Economics Discussion Series 2002-60, Federal Reserve Board.
-\bibitem{nydoj} \href{https://www.justice.gov/archives/opa/pr/justice-department-requires-divestitures-keycorp-s-acquisition-first-niagara-financial-group}{US Department of Justice (2016). KeyCorp and First Niagara divestitures}, April 28, with Attachment A.
+\bibitem{pte} \href{https://doi.org/10.3390/math7030227}{Raghavendran, S. and V. Narayanan (2019). The Prouhet Tarry Escott problem. A review}. \emph{Mathematics} 7(3), 227.
+\bibitem{bel} \href{https://www.sec.gov/Archives/edgar/data/765207/000076520720000075/fnlc-20201214.htm}{The First Bancorp (2020). Purchase of a Belfast office}, Form 8-K, December 14.
 \bibitem{oh} \href{https://www.justice.gov/archives/opa/pr/justice-department-requires-divestitures-huntington-bancshares-incorporated-s-acquisition}{US Department of Justice (2016). Huntington and FirstMerit divestitures}, July, with Attachment A.
+\bibitem{nydoj} \href{https://www.justice.gov/archives/opa/pr/justice-department-requires-divestitures-keycorp-s-acquisition-first-niagara-financial-group}{US Department of Justice (2016). KeyCorp and First Niagara divestitures}, April 28, with Attachment A.
 \bibitem{bbdoj} \href{https://www.justice.gov/archives/opa/pr/justice-department-requires-divestitures-order-bbt-and-suntrust-proceed-merger}{US Department of Justice (2019). BB\&T and SunTrust divestitures}, November 8, with Attachment A.
+\bibitem{wafd} \href{https://dfi.wa.gov/sites/default/files/banks/bulletins/2015-summary.pdf}{Washington State Department of Financial Institutions, Division of Banks (2015). 2015 Bank Summary}, p.~18, HomeStreet Bank.
 \end{thebibliography}
 \end{document}
