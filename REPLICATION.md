@@ -62,4 +62,4 @@ The identifier `outside` is one representative of institutions with zero positio
 
 Run XeLaTeX three times on [paper.tex](paper.tex) in the project root, using Times New Roman, TeX Gyre Termes Math and the packages in the preamble. The LaTeX tables inherited from the first release are in [exhibits.tex](exhibits.tex). The new tables are in the main source and report rounded values of calculations in the additional files. Check integrity with [SHA256SUMS](SHA256SUMS). PDF metadata may vary across builds. The recorded comparison used layout text and all rendered pages.
 
-Astra implemented both calculation paths and performed the replication. Reproducibility here concerns the stated arithmetic and public-data extraction. The actual allocation is established by transaction records.
+Astra, an AI assistant from OpenAI, implemented both calculation paths and performed the replication. Reproducibility here concerns the stated arithmetic and public-data extraction. The actual allocation is established by transaction records.
