@@ -1,3 +1,9 @@
+Current typesetting, 35 pages
+paper.pdf SHA-256  0afc1522622d5a863db30aac3cfedbd3b1725ce0c99c4a6026edee4e4e2ae375
+paper.tex SHA-256  d333cc97a7602adde1f8d016e452ae3a2d956292b68599c790ab2764ca666572
+
+Original verification record, commit 307aa77ca4ea51d7c6fb66820217c464958b9d75
+
 What concentration figures reveal about bank divestitures
 Version 2.0, December 22, 2026
 paper.pdf SHA-256  61bb7b1327f0713dd70b05e62d8d8811aab1a9b1c293f57b761bfc3f469b634e
